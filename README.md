@@ -1,222 +1,378 @@
+
 <div align="center">
 
-```
+<pre>
 ██╗  ██╗ █████╗ ██████╗ ██╗
 ██║  ██║██╔══██╗██╔══██╗██║
 ███████║███████║██████╔╝██║
 ██╔══██║██╔══██║██╔══██╗██║
 ██║  ██║██║  ██║██║  ██║██║
 ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝
-```
+</pre>
 
-### `HARINARAYANAN U` — Software Engineer | Backend & Full-Stack | LLM Applications
+### HARINARAYANAN U
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=64FFDA&center=true&vCenter=true&width=500&lines=Python+Backend+%26+Full-Stack+Engineer;Text-to-SQL+%7C+RAG+%7C+LLM+Integration;FastAPI+%7C+React+%7C+PostgreSQL+%7C+AWS;IEEE+Published+%C2%B7+IATMSI+2026" alt="Typing SVG" />
+**Software Engineer · Backend & Full-Stack · LLM Applications**
+
+`Python` · `FastAPI` · `React` · `PostgreSQL` · `Distributed Systems`
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harinarayanan-u)
-[![Gmail](https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamharriiiii@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IamHarriiii)
-[![Instagram](https://img.shields.io/badge/Instagram-e1306c?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/h.arr.iiiii)
-[![Resume](https://img.shields.io/badge/Resume-Download-blue?style=for-the-badge)](./assets/HARINARAYANAN_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harinarayanan-u)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamharriiiii@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IamHarriiii)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/h.arr.iiiii)
+[![Resume](https://img.shields.io/badge/Resume-Download-238636?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/HARINARAYANAN_Resume.pdf)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/IamHarriii/)
 
 </div>
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+---
 
 ## `$ whoami`
 
 ```yaml
-name        : HARINARAYANAN U
+name        : Harinarayanan U
 location    : Kollam, Kerala, India
-education   : B.Tech CSE @ Amrita Vishwa Vidyapeetham (2022 – 2026) · CGPA 8.11/10
-focus       : Python backend services · full-stack apps · LLM integration · distributed systems
-status      : Open to software engineering roles
-publications: IEEE IATMSI 2026 (IEEE Xplore) · I4Tech 2025 (Scopus)
-award       : 2nd Prize & Most Innovative Project, Evolumin 2025
+
+education   : B.Tech Computer Science & Engineering
+              Amrita Vishwa Vidyapeetham
+              CGPA: 8.11 / 10
+
+focus       : Backend engineering
+              Full-stack applications
+              LLM-powered systems
+              Distributed systems
+
+experience  : 2 software development internships
+
+research    : IEEE IATMSI 2026
+              I4Tech 2025
+
+recognition : 2nd Prize & Most Innovative Project
+              Evolumin 2025
+
+status      : Open to software engineering opportunities
 ```
 
-> *2026 B.Tech CSE graduate with two software development internships, building Python backend services and full-stack applications. Skilled in FastAPI, React, PostgreSQL, REST APIs, LLM integration, and automated testing, with a foundation in distributed systems, security, and cloud deployment.*
+I build backend services and full-stack applications, with a particular interest in reliable systems, AI-powered products, and the engineering behind them.
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+My work spans Python backend development, REST APIs, database-driven applications, LLM integration, automated testing, and cloud deployment.
 
-## `$ cat education.log`
-
-**`Amrita Vishwa Vidyapeetham`** — B.Tech, Computer Science and Engineering *(Nov 2022 – Aug 2026)*
-```
-► CGPA: 8.11/10 · Kollam, Kerala, India
-► Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming,
-  Software Engineering, Operating Systems, DBMS, Computer Networks,
-  Distributed Systems
-```
-
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+---
 
 ## `$ cat experience.log`
 
-<div align="center">
-<img src="./assets/timeline.svg" alt="Timeline: B.Tech at Amrita Nov 2022 to Aug 2026; TiVo internship Aug to Nov 2024; RevGain AI internship Sep 2025 to Feb 2026" />
-</div>
+### `01` — RevGain AI
 
-**`RevGain AI`** — Software Developer Intern *(Sep 2025 – Feb 2026)* · Hyderabad, India
-```
-► Built and deployed a scalable, multi-tenant Text-to-SQL microservice
-  using FastAPI, PostgreSQL, Docker, and AWS EC2 for enterprise data
-  querying through REST APIs
-► Achieved <600 ms p95 latency in API query execution through idempotent
-  request handling, schema-aware SQL generation, and structured input
-  validation
-► Improved complex multi-join SQL generation accuracy to ~85%, reducing
-  errors by ~40% through schema linking, few-shot prompting, and
-  retrieval-augmented generation (RAG)
-► Conducted functional and REST API testing, debugged application issues,
-  and collaborated with product and data teams through code reviews and
-  Agile releases
-```
+**Software Developer Intern**  
+`Hyderabad, India` · `Sep 2025 — Feb 2026`
 
-**`TiVo`** — Software Developer Intern *(Aug 2024 – Nov 2024)* · Bangalore, India
-```
-► Reduced AVPlayer buffering incidents by ~25% through investigation of
-  caching, prefetching, and player-state behavior
-► Contributed to 50+ code reviews and redesigned 8+ SwiftUI components,
-  improving UI consistency and maintainability
-```
+<text-placeholder></text-placeholder>
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+| Metric | Outcome |
+|---|---:|
+| Complex multi-join SQL generation accuracy | **~85%** |
+| API query execution latency | **<600 ms p95** |
+| Error reduction | **~40%** |
 
-## `$ ls projects/`
+**Engineering contributions**
+
+- Built and deployed a scalable, multi-tenant Text-to-SQL microservice using FastAPI, PostgreSQL, Docker, and AWS EC2.
+- Improved SQL generation using schema linking, few-shot prompting, and retrieval-augmented generation.
+- Implemented idempotent request handling, schema-aware SQL generation, and structured input validation.
+- Conducted functional and REST API testing, debugging, and code reviews in an Agile development environment.
+
+`FastAPI` `PostgreSQL` `Docker` `AWS EC2` `RAG` `REST APIs`
+
+---
+
+### `02` — TiVo
+
+**Software Developer Intern**  
+`Bangalore, India` · `Aug 2024 — Nov 2024`
+
+| Metric | Outcome |
+|---|---:|
+| AVPlayer buffering incidents | **~25% reduction** |
+| Code reviews | **50+** |
+| SwiftUI components redesigned | **8+** |
+
+**Engineering contributions**
+
+- Investigated caching, prefetching, and player-state behaviour to reduce AVPlayer buffering incidents.
+- Redesigned SwiftUI components to improve UI consistency and maintainability.
+- Participated in collaborative code reviews and software development workflows.
+
+`Swift` `SwiftUI` `AVPlayer`
+
+---
+
+## `$ ls projects.log`
+
+### `01` — QueueCtl
+
+**Broker-free distributed job queue**
+
+`Python` · `SQLite WAL` · `Flask` · `Socket.IO` · `Docker`
+
+A lightweight job queue built around SQLite WAL, atomic job claiming, concurrent workers, and reliable asynchronous task execution.
+
+[Repository](https://github.com/IamHarriiii/QueueCtl) · [PyPI Package](https://pypi.org/project/queuectl/)
 
 <details>
-<summary><b>⚙️ QueueCtl — Distributed Job Queue (Open Source)</b> <code>Python · SQLite WAL · Flask · Socket.IO · Docker</code></summary>
+<summary><b>Architecture & engineering details</b></summary>
 
 <br/>
 
-- Built and **published on PyPI** a broker-free distributed job queue, coordinating concurrent workers through atomic job claiming with SQLite WAL
-- Implemented retries with exponential backoff, Dead Letter Queues, DAG-based dependencies, and cron scheduling for reliable asynchronous task execution
-- Built a real-time telemetry dashboard for queue health and execution metrics, with Python logging for API requests, errors, and job failures
-- Validated with **86 automated tests across five test suites**; integrated testing, linting, and Docker build checks into **GitHub Actions CI**
+**System architecture**
+
+```text
+                  CLI
+                   |
+          +--------+--------+
+          |                 |
+     Job Queue          Scheduler
+          |              (Cron)
+          |                 |
+          +--------+--------+
+                   |
+            SQLite Storage
+               (WAL)
+                   |
+          Atomic Job Claims
+                   |
+          +--------+--------+
+          |                 |
+       Worker 1          Worker N
+          |                 |
+          +--------+--------+
+                   |
+          Retry / Backoff
+                   |
+             Dead Letter
+                Queue
+
+       Flask + Socket.IO
+        Monitoring UI
+```
+
+**Core engineering decisions**
+
+- **Storage:** SQLite with Write-Ahead Logging for concurrent database access.
+- **Concurrency:** Atomic job claiming to coordinate multiple workers without duplicate claims.
+- **Reliability:** Retry handling with exponential backoff and Dead Letter Queues.
+- **Dependencies:** DAG-based job dependency resolution.
+- **Scheduling:** Cron-based recurring task execution.
+- **Observability:** Real-time telemetry dashboard for queue health and execution metrics.
+
+**Testing & delivery**
+
+- Published as a Python package on PyPI.
+- 86 automated tests across five test suites.
+- GitHub Actions CI with testing, linting, and Docker build checks.
 
 </details>
 
+---
+
+### `02` — SONAR
+
+**Explainable emotion-aware music recommendation platform**
+
+`Python` · `React` · `FastAPI` · `PostgreSQL` · `AWS`
+
+A full-stack platform that analyses text and voice inputs to understand emotional context and generate mood-based music recommendations.
+
+[Repository](https://github.com/IamHarriiii/Sonar) · [IEEE Publication](https://ieeexplore.ieee.org/abstract/document/11465594) · [Live Demo](https://d3k28wwqjkwx9j.cloudfront.net)
+
 <details>
-<summary><b>🎵 SONAR — Emotion-Aware Music Platform</b> <code>Python · React · FastAPI · PostgreSQL · AWS</code></summary>
+<summary><b>Architecture & engineering details</b></summary>
 
 <br/>
 
-- Built a full-stack emotion-aware music platform using React, FastAPI, and PostgreSQL, integrating text analysis, voice transcription, and mood-based recommendations
-- Developed reusable React components and login, dashboard, and profile pages; implemented asynchronous REST APIs with **JWT authentication**, protected endpoints, and input validation
-- Integrated external LLM, transcription, weather, and YouTube Music services; implemented automated tests, GitHub Actions CI, and AWS deployment using **S3, CloudFront, and EC2**
+**System architecture**
+
+```text
+              USER INPUT
+             /          \
+            /            \
+       TEXT INPUT      VOICE INPUT
+           |                |
+      Text Analysis     Transcription
+           |                |
+           +-------+--------+
+                   |
+          Emotion Recognition
+                   |
+          Confidence-Aware
+                Fusion
+                   |
+          Mood Representation
+                   |
+         Recommendation Engine
+                   |
+         Personalized Playlist
+                   |
+          Explainability Layer
+```
+
+**Application engineering**
+
+- Developed reusable React components and login, dashboard, and profile pages.
+- Implemented asynchronous FastAPI REST endpoints.
+- Added JWT authentication, protected endpoints, and input validation.
+- Integrated external LLM, transcription, weather, and YouTube Music services.
+- Used PostgreSQL for application data persistence.
+
+**Deployment & quality**
+
+- AWS S3 and CloudFront for frontend deployment.
+- AWS EC2 for backend deployment.
+- Automated tests and GitHub Actions CI.
+
+**Research**
+
+Co-authored the IEEE IATMSI 2026 paper:
+
+*SONAR: A Hybrid Explainable Emotion-Aware Music Recommendation Framework.*
 
 </details>
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
-
-## `$ cat awards_and_publications.log`
-
-```
-🏆 Evolumin 2025 — 2nd Prize & Most Innovative Project
-   Coreasim: AI-powered corneal biomechanics platform with 3D visualization,
-   finite element analysis (FEA), and personalized surgical recommendations
-
-📄 SONAR: Explainable Emotion-Aware Music Recommendation — IEEE IATMSI 2026 (IEEE Xplore)
-   Co-authored a paper on multimodal, confidence-aware emotion recognition
-   for music recommendation
-
-📄 PrivMod: Federated Learning for Privacy-Preserving Content Moderation — I4Tech 2025 (Scopus)
-   Federated CNN-BERT hybrid → 94% accuracy across 100K+ samples
-```
-
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+---
 
 ## `$ pip list`
 
-<div align="center">
+A categorized inventory of the technologies and engineering concepts I work with.
 
-**Languages**
+```text
+LANGUAGES
+├── Python
+├── Java
+├── JavaScript
+└── SQL
 
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479a1?style=flat-square&logo=postgresql&logoColor=white)
+FRONTEND
+├── React
+├── HTML
+└── CSS
 
-**Frontend**
+BACKEND & DATABASES
+├── FastAPI
+├── Django REST Framework
+├── Flask
+├── REST APIs
+├── PostgreSQL
+├── SQLite
+└── Data Modeling
 
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![HTML](https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css3&logoColor=white)
+AI & LLM ENGINEERING
+├── LLM Integration
+├── Prompt Engineering
+├── Few-Shot Prompting
+└── Retrieval-Augmented Generation
 
-**Backend & Databases**
+TESTING & QUALITY
+├── pytest
+├── Automated Testing
+├── Functional & API Testing
+├── Debugging
+├── GitHub Actions
+└── Code Reviews
 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-![Django REST](https://img.shields.io/badge/Django_REST_Framework-ff1709?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
+SYSTEMS & CLOUD
+├── Distributed Systems
+├── Concurrency
+├── Fault Tolerance
+├── Logging & Telemetry
+├── Observability
+├── AWS
+└── Docker
 
-**AI & LLMs**
+FOUNDATIONS
+├── Data Structures & Algorithms
+├── Object-Oriented Programming
+├── Computer Networks
+└── Agile Development
+```
 
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-6e56cf?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6e56cf?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6e56cf?style=flat-square)
+---
 
-**Testing & Quality**
+## `$ cat awards_and_publications.log`
 
-![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=github-actions&logoColor=white)
-![Code Reviews](https://img.shields.io/badge/Code_Reviews-161b22?style=flat-square)
+**`01` — Evolumin 2025**
 
-**Systems & Cloud**
+<badge color="success">2nd Prize</badge> <badge color="success">Most Innovative Project</badge>
 
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_(EC2_·_S3_·_CloudFront)-ff9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-161b22?style=flat-square)
-![Observability](https://img.shields.io/badge/Observability-161b22?style=flat-square)
+**Coreasim — AI-Powered Corneal Biomechanics Platform**
 
-</div>
+- AI-powered corneal biomechanics platform.
+- 3D visualization and finite element analysis (FEA).
+- Personalized surgical recommendations.
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+**`02` — SONAR · IEEE IATMSI 2026**
+
+**SONAR: A Hybrid Explainable Emotion-Aware Music Recommendation Framework**
+
+Co-authored research on multimodal, confidence-aware emotion recognition for music recommendation.
+
+[Read on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11465594)
+
+**`03` — PrivMod · I4Tech 2025**
+
+**Federated Learning for Privacy-Preserving Content Moderation**
+
+- Federated CNN–BERT hybrid approach.
+- Reported 94% accuracy across 100K+ samples.
+
+[Project repository](https://github.com/IamHarriiii/PrivMod)
+
+---
 
 ## `$ git log --stat`
 
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=IamHarriiii&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=8b949e" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamHarriiii&theme=github_dark&hide_border=true&layout=compact&bg_color=0d1117&title_color=64ffda&text_color=8b949e&langs_count=8" />
-<br/>
-<img src="https://streak-stats.demolab.com/?user=IamHarriiii&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=64ffda&ring=64ffda&fire=64ffda&currStreakLabel=64ffda" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=IamHarriiii&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=8b949e" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamHarriiii&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=64ffda&text_color=8b949e&langs_count=8" />
+
 </div>
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+---
 
 ## `$ ./contributions --city`
 
 <div align="center">
-<img src="./assets/contrib-city.svg" alt="My GitHub contributions drawn as an animated city" />
+
+<img src="./assets/contrib-city.svg" width="100%" alt="Isometric city visualization of GitHub contributions" />
+
 </div>
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
+---
 
-## `$ echo $INTERESTS`
+## `$ leetcode --profile`
 
-```python
-currently_building  = ["RAG-powered backend systems", "LLM-based applications", "open-source dev tooling"]
-ask_me_about        = ["Text-to-SQL", "RAG pipelines", "FastAPI", "distributed job queues"]
+<div align="center">
+
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-IamHarriii-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/IamHarriii/)
+
+[![LeetCode Repository](https://img.shields.io/badge/Practice_Repository-View_Code-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IamHarriiii/LeetCode)
+
+</div>
+
+```text
+FOCUS
+├── Data Structures & Algorithms
+├── Problem Solving
+├── Algorithmic Patterns
+└── Interview Preparation
 ```
 
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
-
-## `$ fortune | cowsay`
+---
 
 <div align="center">
 
-![](https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark)
-
-</div>
-
-<p align="center"><img src="./assets/divider.svg" alt="" /></p>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=IamHarriiii&color=64ffda&style=flat-square&label=profile+views)
+`BUILDING SYSTEMS. SOLVING PROBLEMS. LEARNING CONTINUOUSLY.`
 
 </div>
