@@ -6,11 +6,11 @@ const OUTPUT = "assets/contrib-city.svg";
 
 const GLYPHS = [".", ":", "+", "#", "@"];
 const COLORS = [
-  "#ebedf0",
-  "#9be9a8",
-  "#40c463",
-  "#30a14e",
-  "#216e39",
+  "#d1d5db",
+  "#bbf7d0",
+  "#4ade80",
+  "#16a34a",
+  "#14532d",
 ];
 
 const WIDTH = 1600;
@@ -96,17 +96,7 @@ function renderTypedText(text, x, y, className, start, charDelay) {
     .map((character, index) => {
       const begin = start + index * charDelay;
 
-      return `
-        <tspan opacity="0">
-          ${escapeXml(character)}
-          <set attributeName="opacity"
-            to="1"
-            begin="${animationBegin(begin)}"
-            fill="freeze"/>
-          <set attributeName="opacity"
-            to="0"
-            begin="replay.click"/>
-        </tspan>`;
+      return `<tspan opacity="0">${escapeXml(character)}<set attributeName="opacity" to="1" begin="${animationBegin(begin)}" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan>`;
     })
     .join("");
 }
@@ -332,10 +322,11 @@ function buildSvg(data) {
         monospace;
     }
 
-    .command {
+    ..command {
       fill: #242424;
-      font-size: 20px;
+      font-size: 17px;
       font-weight: 500;
+      letter-spacing: 0;
     }
 
     .glyph {
@@ -346,15 +337,17 @@ function buildSvg(data) {
     }
 
     .month {
-      fill: #929292;
-      font-size: 11px;
-      letter-spacing: 1px;
+      fill: #39734f;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
     }
 
     .summary {
-      fill: #239b50;
-      font-size: 19px;
-      font-weight: 500;
+      fill: #27633e;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
     }
 
     .meta {
@@ -394,12 +387,6 @@ function buildSvg(data) {
     summaryStart,
     summaryDelay
   )}
-  </text>
-
-  <!-- Best day and source -->
-  <text x="${GRID_X}" y="610" class="meta">
-    BEST DAY: ${best.count} · ${escapeXml(bestDate)}
-    / DATA: GITHUB GRAPHQL
   </text>
 
   <!-- Contribution glyph legend -->
