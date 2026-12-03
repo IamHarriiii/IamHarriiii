@@ -99,7 +99,6 @@ async function main() {
         );
     }
 
-    // Retrieve user and contribution data.
     const user = payload.data?.user;
 
     if (!user) {
@@ -108,7 +107,8 @@ async function main() {
 
     const contributions = user.contributionsCollection;
     const calendar = contributions?.contributionCalendar;
-    const repositories = user.repositories?.nodes;
+    const repositoryConnection = user.repositories;
+    const repositories = repositoryConnection?.nodes;
 
     if (!calendar) {
         throw new Error(`No contribution calendar found for @${USER}`);
@@ -134,10 +134,10 @@ async function main() {
     let totalForks = 0;
 
     for (const repo of repositories) {
-        totalStars += repo.stargazerCount;
-        totalForks += repo.forkCount;
+        totalStars += repo.stargazerCount ?? 0;
+        totalForks += repo.forkCount ?? 0;
 
-        for (const edge of repo.languages.edges) {
+        for (const edge of repo.languages?.edges ?? []) {
             const name = edge.node.name;
 
             if (!languageMap[name]) {
@@ -159,18 +159,29 @@ async function main() {
         }))
         .sort((a, b) => b.bytes - a.bytes);
 
+    const totalLanguageBytes = languageStats.reduce(
+        (sum, language) => sum + language.bytes,
+        0
+    );
+
     // Build final JSON data.
     const data = {
         username: USER,
+
+        // Existing contribution-city data.
         startDate: days[0]?.date ?? null,
         totalContributions: calendar.totalContributions,
         dailyCounts: days.map((day) => day.count),
         levels: days.map((day) => day.level).join(""),
         dates: days.map((day) => day.date),
 
+        // Additional GitHub statistics.
         stats: {
             contributionPeriod: "GitHub contribution calendar period",
-            repositoryScope: "First 100 public, non-fork owned repositories",
+
+            repositoryScope:
+                "First 100 public, non-fork owned repositories",
+
             languageBasis: "GitHub-reported language bytes",
 
             totalContributions: calendar.totalContributions,
@@ -179,10 +190,13 @@ async function main() {
             issues: contributions.totalIssueContributions,
             reviews: contributions.totalPullRequestReviewContributions,
 
-            publicRepositories: user.repositories.totalCount,
+            publicRepositories: repositoryConnection.totalCount,
+            repositoriesProcessed: repositories.length,
+
             stars: totalStars,
             forks: totalForks,
 
+            totalLanguageBytes,
             languages: languageStats,
         },
 
@@ -207,14 +221,16 @@ async function main() {
     );
 
     console.log(`Fetched ${days.length} days for @${USER}`);
-    console.log(`Contributions: ${data.stats.totalContributions}`);
+    console.log(`Calendar contributions: ${data.stats.totalContributions}`);
     console.log(`Commits: ${data.stats.commits}`);
     console.log(`Pull requests: ${data.stats.pullRequests}`);
     console.log(`Issues: ${data.stats.issues}`);
     console.log(`Reviews: ${data.stats.reviews}`);
     console.log(`Public repositories: ${data.stats.publicRepositories}`);
+    console.log(`Repositories processed: ${data.stats.repositoriesProcessed}`);
     console.log(`Repository stars: ${data.stats.stars}`);
     console.log(`Repository forks: ${data.stats.forks}`);
+    console.log(`Language bytes: ${data.stats.totalLanguageBytes}`);
     console.log(`Languages detected: ${data.stats.languages.length}`);
     console.log(`Saved: ${OUTPUT}`);
 }

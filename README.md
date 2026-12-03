@@ -68,8 +68,6 @@ My work spans Python backend development, REST APIs, database-driven application
 **Software Developer Intern**  
 `Hyderabad, India` · `Sep 2025 — Feb 2026`
 
-<text-placeholder></text-placeholder>
-
 | Metric | Outcome |
 |---|---:|
 | Complex multi-join SQL generation accuracy | **~85%** |

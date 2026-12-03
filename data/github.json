@@ -1,7 +1,7 @@
 {
   "username": "IamHarriiii",
   "startDate": "2025-11-30",
-  "totalContributions": 389,
+  "totalContributions": 392,
   "dailyCounts": [
     0,
     0,
@@ -371,7 +371,7 @@
     0,
     3,
     19,
-    2
+    5
   ],
   "levels": "000000000000000000000000000000000210000000000041101200000000000000000000000000000000000000000221000000100000000030000003001211111100212114000000000000000000000000000000000000000011110000000000100000100000000000000000000000000002110011000000000000000000011010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000121",
   "dates": [
@@ -745,5 +745,72 @@
     "2026-12-02",
     "2026-12-03"
   ],
-  "updatedAt": "2026-12-03T06:15:57.232Z"
+  "stats": {
+    "contributionPeriod": "GitHub contribution calendar period",
+    "repositoryScope": "First 100 public, non-fork owned repositories",
+    "languageBasis": "GitHub-reported language bytes",
+    "totalContributions": 392,
+    "commits": 385,
+    "pullRequests": 0,
+    "issues": 0,
+    "reviews": 0,
+    "publicRepositories": 11,
+    "repositoriesProcessed": 11,
+    "stars": 0,
+    "forks": 2,
+    "totalLanguageBytes": 11015598,
+    "languages": [
+      {
+        "name": "Python",
+        "bytes": 9876777,
+        "color": "#3572A5"
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 753810,
+        "color": "#f1e05a"
+      },
+      {
+        "name": "CSS",
+        "bytes": 272068,
+        "color": "#663399"
+      },
+      {
+        "name": "HTML",
+        "bytes": 73941,
+        "color": "#e34c26"
+      },
+      {
+        "name": "PowerShell",
+        "bytes": 18066,
+        "color": "#012456"
+      },
+      {
+        "name": "Shell",
+        "bytes": 8749,
+        "color": "#89e051"
+      },
+      {
+        "name": "Roff",
+        "bytes": 6659,
+        "color": "#ecdebe"
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 2718,
+        "color": "#384d54"
+      },
+      {
+        "name": "Makefile",
+        "bytes": 1473,
+        "color": "#427819"
+      },
+      {
+        "name": "Mako",
+        "bytes": 1337,
+        "color": "#7e858d"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-03T07:31:39.087Z"
 }
