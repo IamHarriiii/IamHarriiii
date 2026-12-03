@@ -35,12 +35,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetch-github.mjs
 
-      - name: Generate animated terminal SVG
+      - name: Generate contribution city
         run: node scripts/generate-contrib-city.mjs
+
+      - name: Generate GitHub statistics cards
+        run: node scripts/generate-github-stats.mjs
 
       - name: Commit generated files
         run: |
-          git add data/github.json assets/contrib-city.svg
+          git add data/github.json assets/contrib-city.svg \ assets/github-stats.svg assets/top-languages.svg
 
           if git diff --cached --quiet; then
             echo "Contribution data and animation are unchanged."
@@ -52,3 +55,5 @@ jobs:
 
           git commit -m "chore: update terminal contribution graph"
           git push
+      
+      

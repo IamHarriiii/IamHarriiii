@@ -333,9 +333,19 @@ Co-authored research on multimodal, confidence-aware emotion recognition for mus
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=IamHarriiii&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=8b949e" />
+<img
+  src="./assets/github-stats.svg"
+  width="100%"
+  alt="GitHub engineering statistics"
+/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamHarriiii&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=64ffda&text_color=8b949e&langs_count=8" />
+<br/>
+
+<img
+  src="./assets/top-languages.svg"
+  width="100%"
+  alt="Programming language distribution"
+/>
 
 </div>
 

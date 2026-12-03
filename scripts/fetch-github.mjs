@@ -9,6 +9,10 @@ const QUERY = `
 query ($login: String!) {
   user(login: $login) {
     contributionsCollection {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalPullRequestReviewContributions
       contributionCalendar {
         totalContributions
         weeks {
@@ -16,6 +20,28 @@ query ($login: String!) {
             date
             contributionCount
             contributionLevel
+          }
+        }
+      }
+    }
+
+    repositories(
+      first: 100
+      ownerAffiliations: OWNER
+      privacy: PUBLIC
+      isFork: false
+    ) {
+      totalCount
+      nodes {
+        stargazerCount
+        forkCount
+        languages(first: 20) {
+          edges {
+            size
+            node {
+              name
+              color
+            }
           }
         }
       }
@@ -34,6 +60,7 @@ const LEVEL_MAP = {
 
 function getToken() {
     const token = process.env.GH_PAT || process.env.GITHUB_TOKEN;
+
     if (token) return token;
 
     try {
@@ -72,13 +99,26 @@ async function main() {
         );
     }
 
-    const calendar =
-        payload.data?.user?.contributionsCollection?.contributionCalendar;
+    // Retrieve user and contribution data.
+    const user = payload.data?.user;
+
+    if (!user) {
+        throw new Error(`GitHub user @${USER} was not found.`);
+    }
+
+    const contributions = user.contributionsCollection;
+    const calendar = contributions?.contributionCalendar;
+    const repositories = user.repositories?.nodes;
 
     if (!calendar) {
         throw new Error(`No contribution calendar found for @${USER}`);
     }
 
+    if (!Array.isArray(repositories)) {
+        throw new Error("GitHub did not return repository data.");
+    }
+
+    // Process contribution calendar.
     const days = calendar.weeks.flatMap((week) =>
         week.contributionDays.map((day) => ({
             date: day.date,
@@ -87,6 +127,39 @@ async function main() {
         }))
     );
 
+    // Aggregate repository statistics and language usage.
+    const languageMap = {};
+
+    let totalStars = 0;
+    let totalForks = 0;
+
+    for (const repo of repositories) {
+        totalStars += repo.stargazerCount;
+        totalForks += repo.forkCount;
+
+        for (const edge of repo.languages.edges) {
+            const name = edge.node.name;
+
+            if (!languageMap[name]) {
+                languageMap[name] = {
+                    bytes: 0,
+                    color: edge.node.color,
+                };
+            }
+
+            languageMap[name].bytes += edge.size;
+        }
+    }
+
+    const languageStats = Object.entries(languageMap)
+        .map(([name, details]) => ({
+            name,
+            bytes: details.bytes,
+            color: details.color,
+        }))
+        .sort((a, b) => b.bytes - a.bytes);
+
+    // Build final JSON data.
     const data = {
         username: USER,
         startDate: days[0]?.date ?? null,
@@ -94,9 +167,29 @@ async function main() {
         dailyCounts: days.map((day) => day.count),
         levels: days.map((day) => day.level).join(""),
         dates: days.map((day) => day.date),
+
+        stats: {
+            contributionPeriod: "GitHub contribution calendar period",
+            repositoryScope: "First 100 public, non-fork owned repositories",
+            languageBasis: "GitHub-reported language bytes",
+
+            totalContributions: calendar.totalContributions,
+            commits: contributions.totalCommitContributions,
+            pullRequests: contributions.totalPullRequestContributions,
+            issues: contributions.totalIssueContributions,
+            reviews: contributions.totalPullRequestReviewContributions,
+
+            publicRepositories: user.repositories.totalCount,
+            stars: totalStars,
+            forks: totalForks,
+
+            languages: languageStats,
+        },
+
         updatedAt: new Date().toISOString(),
     };
 
+    // Validate contribution arrays.
     if (
         data.dailyCounts.length !== data.levels.length ||
         data.dailyCounts.length !== data.dates.length
@@ -104,11 +197,25 @@ async function main() {
         throw new Error("Contribution arrays have inconsistent lengths.");
     }
 
+    // Save generated data.
     await mkdir("data", { recursive: true });
-    await writeFile(OUTPUT, JSON.stringify(data, null, 2) + "\n", "utf8");
+
+    await writeFile(
+        OUTPUT,
+        JSON.stringify(data, null, 2) + "\n",
+        "utf8"
+    );
 
     console.log(`Fetched ${days.length} days for @${USER}`);
-    console.log(`Total contributions: ${data.totalContributions}`);
+    console.log(`Contributions: ${data.stats.totalContributions}`);
+    console.log(`Commits: ${data.stats.commits}`);
+    console.log(`Pull requests: ${data.stats.pullRequests}`);
+    console.log(`Issues: ${data.stats.issues}`);
+    console.log(`Reviews: ${data.stats.reviews}`);
+    console.log(`Public repositories: ${data.stats.publicRepositories}`);
+    console.log(`Repository stars: ${data.stats.stars}`);
+    console.log(`Repository forks: ${data.stats.forks}`);
+    console.log(`Languages detected: ${data.stats.languages.length}`);
     console.log(`Saved: ${OUTPUT}`);
 }
 
