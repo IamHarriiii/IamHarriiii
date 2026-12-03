@@ -1,5 +1,5 @@
 
-name: Update Contribution City
+name: Update Terminal Contributions
 
 on:
   schedule:
@@ -11,12 +11,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: contribution-city
+  group: terminal-contributions
   cancel-in-progress: true
 
 jobs:
   generate:
-    name: Generate contribution city
+    name: Fetch data and generate terminal animation
     runs-on: ubuntu-latest
 
     steps:
@@ -28,24 +28,27 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate SVG
+      - name: Fetch GitHub contribution data
         env:
-          GH_USER: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: IamHarriiii
           GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-github.mjs
+
+      - name: Generate animated terminal SVG
         run: node scripts/generate-contrib-city.mjs
 
-      - name: Commit updated city
+      - name: Commit generated files
         run: |
-          git add assets/contrib-city.svg
+          git add data/github.json assets/contrib-city.svg
 
           if git diff --cached --quiet; then
-            echo "Contribution city has not changed."
+            echo "Contribution data and animation are unchanged."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git commit -m "chore: update contribution city"
+          git commit -m "chore: update terminal contribution graph"
           git push

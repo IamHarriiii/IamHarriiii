@@ -1,65 +1,34 @@
 
-import { writeFileSync, mkdirSync } from "node:fs";
-import { execSync } from "node:child_process";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
 
-const USER = process.env.GH_USER || "IamHarriiii";
+const INPUT = "data/github.json";
 const OUTPUT = "assets/contrib-city.svg";
 
-const GRAPHQL_QUERY = `
-query ($login: String!) {
-  user(login: $login) {
-    contributionsCollection {
-      contributionCalendar {
-        totalContributions
-        weeks {
-          contributionDays {
-            date
-            weekday
-            contributionCount
-            contributionLevel
-          }
-        }
-      }
-    }
-  }
-}
-`;
-
-const LEVELS = {
-  NONE: 0,
-  FIRST_QUARTILE: 1,
-  SECOND_QUARTILE: 2,
-  THIRD_QUARTILE: 3,
-  FOURTH_QUARTILE: 4,
-};
-
-const PALETTE = [
-  "#17212b",
-  "#164b4a",
-  "#1c6a66",
-  "#26948a",
-  "#52c7b4",
+const GLYPHS = [".", ":", "+", "#", "@"];
+const COLORS = [
+  "#ebedf0",
+  "#9be9a8",
+  "#40c463",
+  "#30a14e",
+  "#216e39",
 ];
 
-const ACCENT = "#64ffda";
-const BACKGROUND = "#0b1118";
-const MUTED = "#82919f";
-const GRID = "#1b2934";
+const WIDTH = 1600;
+const HEIGHT = 675;
 
-const CELL_X = 17;
-const CELL_Y = 8.5;
+const GRID_X = 76;
+const GRID_Y = 265;
+const COL_GAP = 28;
+const ROW_GAP = 34;
 
-const FOOT_WIDTH = 13;
-const FOOT_DEPTH = 7;
+const COMMAND_START = 0;
+const COMMAND_CHAR_DELAY = 0.035;
 
-const ORIGIN_X = 140;
-const ORIGIN_Y = 145;
-
-const ROWS = 7;
-
-// --------------------------------------------------
-// Utilities
-// --------------------------------------------------
+const GRID_START = 2.0;
+const DAY_STAGGER = 0.002;
+const SCRAMBLE_FRAMES = 7;
+const SCRAMBLE_DELAY = 0.055;
+const SCRAMBLE_DURATION = 0.075;
 
 function escapeXml(value) {
   return String(value)
@@ -70,229 +39,23 @@ function escapeXml(value) {
     .replaceAll("'", "&apos;");
 }
 
-function formatDate(date) {
-  return new Date(`${date}T00:00:00Z`).toLocaleDateString("en-US", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "UTC",
-  });
+function parseDate(date) {
+  return new Date(`${date}T00:00:00Z`);
 }
 
-function shortDate(date) {
-  return new Date(`${date}T00:00:00Z`).toLocaleDateString("en-US", {
-    day: "numeric",
-    month: "short",
-    timeZone: "UTC",
-  });
-}
+function calculateStreak(dates, counts) {
+  if (!dates.length) return 0;
 
-function shade(hex, amount, target = 0) {
-  const number = parseInt(hex.slice(1), 16);
-
-  const channels = [
-    (number >> 16) & 255,
-    (number >> 8) & 255,
-    number & 255,
-  ];
-
-  const mixed = channels.map((channel) =>
-    Math.round(channel + (target - channel) * amount)
-  );
-
-  return (
-    "#" +
-    mixed.map((channel) => channel.toString(16).padStart(2, "0")).join("")
-  );
-}
-
-function polygon(points, fill, extra = "") {
-  const coordinates = points
-    .map((point) => `${point.x.toFixed(1)},${point.y.toFixed(1)}`)
-    .join(" ");
-
-  return `<polygon points="${coordinates}" fill="${fill}" ${extra}/>`;
-}
-
-function diamond(cx, cy) {
-  return [
-    { x: cx, y: cy - FOOT_DEPTH / 2 },
-    { x: cx + FOOT_WIDTH / 2, y: cy },
-    { x: cx, y: cy + FOOT_DEPTH / 2 },
-    { x: cx - FOOT_WIDTH / 2, y: cy },
-  ];
-}
-
-function contributionHeight(count, maximum) {
-  if (count <= 0) return 0;
-
-  const normalized = Math.log1p(count) / Math.log1p(maximum || 1);
-
-  return 6 + normalized * 38;
-}
-
-function levelForCount(count) {
-  if (count === 0) return 0;
-  if (count < 3) return 1;
-  if (count < 7) return 2;
-  if (count < 14) return 3;
-  return 4;
-}
-
-// --------------------------------------------------
-// Mock data
-// --------------------------------------------------
-
-function seededRandom(seed) {
-  return function () {
-    seed |= 0;
-    seed = (seed + 0x6d2b79f5) | 0;
-
-    let value = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
-
-    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-function loadMockData() {
-  const random = seededRandom(2026);
-
-  const today = new Date();
-  today.setUTCHours(0, 0, 0, 0);
-
-  const start = new Date(today);
-  start.setUTCDate(start.getUTCDate() - 370);
-  start.setUTCDate(start.getUTCDate() - start.getUTCDay());
-
-  const weeks = [];
-
-  for (let col = 0; col < 53; col++) {
-    const week = [];
-
-    for (let row = 0; row < ROWS; row++) {
-      const date = new Date(start);
-      date.setUTCDate(start.getUTCDate() + col * 7 + row);
-
-      const active = random() > 0.31;
-      const count = active
-        ? Math.floor(Math.pow(random(), 1.65) * 28) + 1
-        : 0;
-
-      week.push({
-        date: date.toISOString().slice(0, 10),
-        weekday: row,
-        count,
-        level: levelForCount(count),
-      });
-    }
-
-    weeks.push(week);
-  }
-
-  const days = weeks.flat();
-
-  return {
-    weeks,
-    days,
-    total: days.reduce((sum, day) => sum + day.count, 0),
-  };
-}
-
-// --------------------------------------------------
-// GitHub contribution data
-// --------------------------------------------------
-
-async function loadGitHubData() {
-  let token = process.env.GH_PAT || process.env.GITHUB_TOKEN;
-
-  if (!token) {
-    try {
-      token = execSync("gh auth token", {
-        stdio: ["ignore", "pipe", "ignore"],
-      })
-        .toString()
-        .trim();
-    } catch {
-      // Continue to the error below.
-    }
-  }
-
-  if (!token) {
-    throw new Error(
-      "No GitHub token found. Set GH_PAT, GITHUB_TOKEN, or authenticate using gh CLI."
-    );
-  }
-
-  const response = await fetch("https://api.github.com/graphql", {
-    method: "POST",
-    headers: {
-      Authorization: `bearer ${token}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      query: GRAPHQL_QUERY,
-      variables: { login: USER },
-    }),
-  });
-
-  const payload = await response.json();
-
-  if (!response.ok) {
-    throw new Error(
-      `GitHub API error (${response.status}): ${JSON.stringify(payload)}`
-    );
-  }
-
-  if (payload.errors?.length) {
-    throw new Error(
-      `GitHub GraphQL error: ${JSON.stringify(payload.errors)}`
-    );
-  }
-
-  const calendar =
-    payload.data?.user?.contributionsCollection?.contributionCalendar;
-
-  if (!calendar) {
-    throw new Error(`Could not find contribution calendar for ${USER}`);
-  }
-
-  const weeks = calendar.weeks.map((week) =>
-    week.contributionDays.map((day) => ({
-      date: day.date,
-      weekday: day.weekday,
-      count: day.contributionCount,
-      level: LEVELS[day.contributionLevel] ?? 0,
-    }))
-  );
-
-  return {
-    weeks,
-    days: weeks.flat(),
-    total: calendar.totalContributions,
-  };
-}
-
-// --------------------------------------------------
-// Contribution metrics
-// --------------------------------------------------
-
-function calculateStreak(days) {
   const today = new Date().toISOString().slice(0, 10);
+  let index = dates.length - 1;
 
-  let index = days.length - 1;
+  while (index >= 0 && dates[index] > today) index--;
 
-  while (index >= 0 && days[index].date > today) {
-    index--;
-  }
-
-  if (index >= 0 && days[index].count === 0) {
-    index--;
-  }
+  if (index >= 0 && counts[index] === 0) index--;
 
   let streak = 0;
 
-  while (index >= 0 && days[index].count > 0) {
+  while (index >= 0 && counts[index] > 0) {
     streak++;
     index--;
   }
@@ -300,355 +63,390 @@ function calculateStreak(days) {
   return streak;
 }
 
-function getBestDay(days) {
-  return days.reduce(
-    (best, day) => (day.count > best.count ? day : best),
-    { count: 0, date: "" }
-  );
-}
+function findBestDay(dates, counts) {
+  let bestIndex = -1;
 
-// --------------------------------------------------
-// Isometric building renderer
-// --------------------------------------------------
-
-function renderWindows(topA, topB, height, color) {
-  if (height < 15) return "";
-
-  const windowRows = height > 31 ? [0.2, 0.52, 0.78] : [0.3, 0.68];
-
-  function point(u, v) {
-    return {
-      x: topA.x + (topB.x - topA.x) * u,
-      y: topA.y + (topB.y - topA.y) * u + height * v,
-    };
+  for (let i = 0; i < counts.length; i++) {
+    if (bestIndex < 0 || counts[i] > counts[bestIndex]) {
+      bestIndex = i;
+    }
   }
 
-  return windowRows
-    .map((v) => {
-      const windowPoints = [
-        point(0.25, v),
-        point(0.66, v),
-        point(0.66, v + 0.1),
-        point(0.25, v + 0.1),
-      ];
+  return {
+    count: bestIndex < 0 ? 0 : counts[bestIndex],
+    date: bestIndex < 0 ? "" : dates[bestIndex],
+  };
+}
 
-      return polygon(
-        windowPoints,
-        color,
-        'opacity="0.78"'
-      );
+function seededRandom(seed) {
+  let value = seed >>> 0;
+
+  return () => {
+    value = (value * 1664525 + 1013904223) >>> 0;
+    return value / 4294967296;
+  };
+}
+
+function animationBegin(seconds) {
+  return `${seconds.toFixed(3)}s; replay.click+${seconds.toFixed(3)}s`;
+}
+
+function renderTypedText(text, x, y, className, start, charDelay) {
+  return [...text]
+    .map((character, index) => {
+      const begin = start + index * charDelay;
+
+      return `
+        <tspan opacity="0">
+          ${escapeXml(character)}
+          <set attributeName="opacity"
+            to="1"
+            begin="${animationBegin(begin)}"
+            fill="freeze"/>
+          <set attributeName="opacity"
+            to="0"
+            begin="replay.click"/>
+        </tspan>`;
     })
     .join("");
 }
 
-function renderBuilding(day, col, row, maximum) {
-  const cx = ORIGIN_X + col * CELL_X - row * CELL_X;
-  const cy = ORIGIN_Y + col * CELL_Y + row * CELL_Y;
-
-  const base = diamond(cx, cy);
-
-  const title = `${day.date}: ${day.count} contributions`;
-
-  let result = `<g><title>${escapeXml(title)}</title>`;
-
-  // Ground tile
-  result += polygon(
-    base,
-    "#111c26",
-    `stroke="${GRID}" stroke-width="0.55"`
-  );
-
-  if (day.count === 0) {
-    result += "</g>";
-    return result;
-  }
-
-  const height = contributionHeight(day.count, maximum);
-  const color = PALETTE[Math.max(1, Math.min(4, day.level))];
-
-  // Top face
-  const top = base.map((point) => ({
-    x: point.x,
-    y: point.y - height,
-  }));
-
-  const [topA, topB, topC, topD] = top;
-  const [baseA, baseB, baseC, baseD] = base;
-
-  // Left-facing wall
-  result += polygon(
-    [topA, topD, baseD, baseA],
-    shade(color, 0.52)
-  );
-
-  // Right-facing wall
-  result += polygon(
-    [topA, topB, baseB, baseA],
-    shade(color, 0.34)
-  );
-
-  // Roof
-  result += polygon(
-    top,
-    shade(color, 0.18),
-    `stroke="${shade(color, 0.35, 255)}" stroke-width="0.35"`
-  );
-
-  // Illuminated windows
-  result += renderWindows(
-    topA,
-    topB,
-    height,
-    ACCENT
-  );
-
-  // Roof accent for stronger contribution days
-  if (day.level >= 3) {
-    result += `<circle cx="${topA.x}" cy="${topA.y}" r="1.3" fill="${ACCENT}" opacity="0.9"/>`;
-  }
-
-  result += "</g>";
-
-  return result;
-}
-
-// --------------------------------------------------
-// Month labels
-// --------------------------------------------------
-
-function renderMonthLabels(days, width) {
-  const labels = [];
-  const seen = new Set();
-
-  for (let col = 0; col < days.length; col++) {
-    const firstDay = days[col].find((day) => {
-      const date = new Date(`${day.date}T00:00:00Z`);
-      return date.getUTCDate() === 1;
-    });
-
-    if (!firstDay) continue;
-
-    const month = new Date(`${firstDay.date}T00:00:00Z`)
-      .toLocaleDateString("en-US", {
-        month: "short",
-        timeZone: "UTC",
-      })
-      .toUpperCase();
-
-    if (seen.has(month)) continue;
-    seen.add(month);
-
-    const x =
-      42 + (col / Math.max(1, days.length - 1)) * (width - 84);
-
-    labels.push(
-      `<text x="${x.toFixed(1)}" y="91" class="month">${month}</text>`
-    );
-  }
-
-  return labels.join("");
-}
-
-// --------------------------------------------------
-// Main SVG generation
-// --------------------------------------------------
-
-function generateSvg(data) {
-  const { weeks, days, total } = data;
-
-  const columns = weeks.length;
-  const maximum = Math.max(1, ...days.map((day) => day.count));
-
-  const streak = calculateStreak(days);
-  const best = getBestDay(days);
-
-  const width =
-    ORIGIN_X +
-    (columns - 1) * CELL_X +
-    ROWS * CELL_X +
-    90;
-
-  const bottom =
-    ORIGIN_Y +
-    (columns + ROWS - 2) * CELL_Y +
-    FOOT_DEPTH +
-    20;
-
-  const height = bottom + 85;
-
-  // Painter's order: farthest cells first, nearest cells last.
-  const ordered = [];
-
-  for (let col = 0; col < columns; col++) {
-    for (let row = 0; row < ROWS; row++) {
-      const day = weeks[col].find((item) => item.weekday === row);
-
-      if (day) {
-        ordered.push({ day, col, row });
-      }
-    }
-  }
-
-  ordered.sort((a, b) => {
-    const depthA = a.col + a.row;
-    const depthB = b.col + b.row;
-
-    return depthA - depthB || a.col - b.col;
-  });
-
-  const buildings = ordered
-    .map(({ day, col, row }) =>
-      renderBuilding(day, col, row, maximum)
-    )
-    .join("\n");
-
-  const monthLabels = renderMonthLabels(weeks, width);
-
-  const legendY = height - 36;
-  const legendX = width - 245;
-
-  const legend = PALETTE.map(
-    (color, index) =>
-      `<rect x="${legendX + index * 25}" y="${legendY - 9}" width="15" height="9" rx="1.5" fill="${color}"/>`
-  ).join("");
-
-  const bestLabel = best.date
-    ? `${best.count} · ${shortDate(best.date)}`
-    : "No contributions yet";
-
-  const generated = new Date().toISOString().slice(0, 10);
+function renderCommand(username) {
+  const command = `${username.toLowerCase()}@github ~ $ ./contributions.sh`;
 
   return `
+    <text x="${GRID_X}" y="105" class="command">
+      ${renderTypedText(
+    command,
+    GRID_X,
+    105,
+    "command",
+    COMMAND_START,
+    COMMAND_CHAR_DELAY
+  )}
+    </text>`;
+}
+
+function renderDay(day, index, column, row, random) {
+  const x = GRID_X + column * COL_GAP;
+  const y = GRID_Y + row * ROW_GAP;
+
+  const finalGlyph = GLYPHS[day.level];
+  const finalColor = COLORS[day.level];
+
+  const dayStart = GRID_START + index * DAY_STAGGER;
+
+  const scramble = Array.from(
+    { length: SCRAMBLE_FRAMES },
+    (_, frame) => {
+      const glyph = GLYPHS[Math.floor(random() * GLYPHS.length)];
+      const color = COLORS[Math.floor(random() * COLORS.length)];
+
+      const begin =
+        dayStart + frame * SCRAMBLE_DELAY;
+
+      return `
+        <text
+          x="${x}"
+          y="${y}"
+          class="glyph"
+          fill="${color}"
+          opacity="0">
+          ${glyph}
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="${animationBegin(begin)}"
+            dur="${SCRAMBLE_DURATION}s"
+            fill="remove"/>
+        </text>`;
+    }
+  ).join("");
+
+  const settleAt =
+    dayStart +
+    SCRAMBLE_FRAMES * SCRAMBLE_DELAY +
+    0.04;
+
+  const final = `
+    <text
+      x="${x}"
+      y="${y}"
+      class="glyph"
+      fill="${finalColor}"
+      opacity="0">
+      ${finalGlyph}
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="${animationBegin(settleAt)}"
+        fill="freeze"/>
+      <set
+        attributeName="opacity"
+        to="0"
+        begin="replay.click"/>
+    </text>`;
+
+  return `
+    <g>
+      <title>${escapeXml(day.date)}: ${day.count} contributions</title>
+      ${scramble}
+      ${final}
+    </g>`;
+}
+
+function renderMonthLabels(dates, firstWeekday) {
+  const labels = [];
+  let previousMonth = -1;
+
+  dates.forEach((date, index) => {
+    const parsed = parseDate(date);
+    const month = parsed.getUTCMonth();
+
+    if (parsed.getUTCDate() !== 1 || month === previousMonth) {
+      return;
+    }
+
+    const column = Math.floor((firstWeekday + index) / 7);
+    const x = GRID_X + column * COL_GAP;
+
+    labels.push(`
+      <text x="${x}" y="218" class="month">
+        ${parsed.toLocaleDateString("en-US", {
+      month: "short",
+      timeZone: "UTC",
+    }).toUpperCase()}
+      </text>`);
+
+    previousMonth = month;
+  });
+
+  return labels.join("\n");
+}
+
+function buildSvg(data) {
+  const {
+    username,
+    totalContributions,
+    dailyCounts,
+    levels,
+    dates,
+  } = data;
+
+  if (
+    !Array.isArray(dailyCounts) ||
+    !Array.isArray(dates) ||
+    typeof levels !== "string" ||
+    dailyCounts.length !== dates.length ||
+    dailyCounts.length !== levels.length ||
+    dailyCounts.some(
+      (count) => !Number.isInteger(count) || count < 0
+    ) ||
+    !/^[0-4]*$/.test(levels)
+  ) {
+    throw new Error("Invalid contribution data in data/github.json.");
+  }
+
+  const firstWeekday = dates.length
+    ? parseDate(dates[0]).getUTCDay()
+    : 0;
+
+  const random = seededRandom(20261203);
+
+  // Pad the partial first week so Sunday is always the first row.
+  const days = Array(firstWeekday).fill(null);
+
+  dates.forEach((date, index) => {
+    days.push({
+      date,
+      count: dailyCounts[index],
+      level: Number(levels[index]),
+    });
+  });
+
+  const grid = days
+    .map((day, index) => {
+      if (!day) return "";
+
+      const column = Math.floor(index / 7);
+      const row = index % 7;
+
+      return renderDay(day, index, column, row, random);
+    })
+    .join("\n");
+
+  const best = findBestDay(dates, dailyCounts);
+  const streak = calculateStreak(dates, dailyCounts);
+
+  const command =
+    `${username.toLowerCase()}@github ~ $ ./contributions.sh`;
+
+  const lastDayStart =
+    GRID_START + Math.max(0, days.length - 1) * DAY_STAGGER;
+
+  const gridEnd =
+    lastDayStart +
+    SCRAMBLE_FRAMES * SCRAMBLE_DELAY +
+    0.04;
+
+  const summary =
+    `${totalContributions.toLocaleString("en-US")} contributions` +
+    `   ·   ${streak} day streak` +
+    `   ·   best day ${best.count}`;
+
+  const summaryStart = gridEnd + 0.25;
+  const summaryDelay = 0.035;
+
+  const bestDate = best.date
+    ? parseDate(best.date).toLocaleDateString("en-US", {
+      day: "numeric",
+      month: "short",
+      timeZone: "UTC",
+    })
+    : "—";
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="${width}"
-     height="${height}"
-     viewBox="0 0 ${width} ${height}"
-     role="img"
-     aria-label="Isometric GitHub contribution city for ${escapeXml(USER)}">
+  width="${WIDTH}"
+  height="${HEIGHT}"
+  viewBox="0 0 ${WIDTH} ${HEIGHT}"
+  role="img"
+  aria-label="Animated terminal contribution graph for @${escapeXml(username)}">
 
-  <title>${escapeXml(USER)} — GitHub Contribution City</title>
+  <title>@${escapeXml(username)} — In the terminal</title>
 
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1118"/>
-      <stop offset="100%" stop-color="#101b25"/>
-    </linearGradient>
-  </defs>
+  <desc>
+    The command types itself. Daily contribution characters scramble
+    and settle into five glyphs and five GitHub contribution colors.
+  </desc>
 
-  <rect width="${width}" height="${height}" rx="12" fill="url(#background)"/>
+  <rect width="${WIDTH}" height="${HEIGHT}" rx="16" fill="#ffffff"/>
 
   <style>
     text {
-      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family:
+        "SFMono-Regular",
+        "Cascadia Code",
+        "Roboto Mono",
+        Consolas,
+        monospace;
     }
 
-    .heading {
-      fill: ${ACCENT};
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 1.1px;
+    .command {
+      fill: #242424;
+      font-size: 20px;
+      font-weight: 500;
     }
 
-    .subheading {
-      fill: ${MUTED};
-      font-size: 10px;
-      letter-spacing: 0.7px;
-    }
-
-    .metric {
-      fill: #e6edf3;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .metric-label {
-      fill: ${MUTED};
-      font-size: 9px;
-      letter-spacing: 0.6px;
+    .glyph {
+      font-size: 22px;
+      font-weight: 650;
+      text-anchor: middle;
+      dominant-baseline: middle;
     }
 
     .month {
-      fill: #718494;
-      font-size: 8px;
-      letter-spacing: 0.8px;
+      fill: #929292;
+      font-size: 11px;
+      letter-spacing: 1px;
     }
 
-    .footer {
-      fill: #657786;
-      font-size: 8px;
-      letter-spacing: 0.6px;
+    .summary {
+      fill: #239b50;
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .meta {
+      fill: #888888;
+      font-size: 11px;
+      letter-spacing: 0.5px;
+    }
+    .legend {
+      fill: #777777;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .replay {
+      fill: #666666;
+      font-size: 11px;
+      cursor: pointer;
     }
   </style>
 
-  <!-- Header -->
-  <text x="38" y="37" class="heading">
-    CONTRIBUTION DISTRICT
+  <!-- Typed command -->
+  ${renderCommand(username)}
+
+  <!-- Month labels -->
+  ${renderMonthLabels(dates, firstWeekday)}
+
+  <!-- Animated daily contribution glyphs -->
+  ${grid}
+
+  <!-- Typed summary -->
+  <text x="${GRID_X}" y="565" class="summary">
+    ${renderTypedText(
+    summary,
+    GRID_X,
+    565,
+    "summary",
+    summaryStart,
+    summaryDelay
+  )}
   </text>
 
-  <text x="38" y="57" class="subheading">
-    ${escapeXml(USER.toUpperCase())} / LAST 12 MONTHS
+  <!-- Best day and source -->
+  <text x="${GRID_X}" y="610" class="meta">
+    BEST DAY: ${best.count} · ${escapeXml(bestDate)}
+    / DATA: GITHUB GRAPHQL
   </text>
 
-  <text x="${width - 38}" y="35" text-anchor="end" class="metric">
-    ${total.toLocaleString("en-US")}
+  <!-- Contribution glyph legend -->
+  <text x="${GRID_X}" y="610" class="meta">
+    EACH CHARACTER = ONE DAY
   </text>
 
-  <text x="${width - 38}" y="51" text-anchor="end" class="metric-label">
-    TOTAL CONTRIBUTIONS
-  </text>
+  <text x="${GRID_X}" y="635" class="legend">. NONE</text>
+  <text x="${GRID_X + 150}" y="635" class="legend">: LOW</text>
+  <text x="${GRID_X + 285}" y="635" class="legend">+ MODERATE</text>
+  <text x="${GRID_X + 500}" y="635" class="legend"># HIGH</text>
+  <text x="${GRID_X + 635}" y="635" class="legend">@ VERY HIGH</text>
 
-  <text x="${width - 38}" y="73" text-anchor="end" class="subheading">
-    ${streak} DAY STREAK
-  </text>
+  <!-- Replay restarts every SMIL animation through replay.click -->
+  <g id="replay" role="button" tabindex="0">
+    <rect
+      x="${WIDTH - 100}"
+      y="620"
+      width="82"
+      height="24"
+      rx="6"
+      fill="#ffffff"
+      stroke="#e5e5e5"/>
+    <text
+      x="${WIDTH - 59}"
+      y="636"
+      text-anchor="middle"
+      class="replay">↻ REPLAY</text>
+  </g>
 
-  <text x="38" y="78" class="subheading">
-    PEAK ACTIVITY: ${escapeXml(bestLabel)}
-  </text>
-
-  <!-- Month markers -->
-  ${monthLabels}
-
-  <!-- Isometric city -->
-  ${buildings}
-
-  <!-- Legend -->
-  <text x="${legendX - 38}" y="${legendY - 1}" class="footer">
-    LESS
-  </text>
-
-  ${legend}
-
-  <text x="${legendX + 140}" y="${legendY - 1}" class="footer">
-    MORE
-  </text>
-
-  <!-- Footer -->
-  <text x="38" y="${height - 15}" class="footer">
-    GENERATED ${generated} · SOURCE: GITHUB CONTRIBUTION GRAPHQL API
-  </text>
-
-</svg>
-`;
+</svg>`;
 }
 
-// --------------------------------------------------
-// Execute
-// --------------------------------------------------
+async function main() {
+  const data = JSON.parse(await readFile(INPUT, "utf8"));
+  const svg = buildSvg(data);
 
-const data = process.argv.includes("--mock")
-  ? loadMockData()
-  : await loadGitHubData();
+  await mkdir("assets", { recursive: true });
+  await writeFile(OUTPUT, svg, "utf8");
 
-const svg = generateSvg(data);
+  console.log(`Generated: ${OUTPUT}`);
+  console.log(`User: ${data.username}`);
+  console.log(`Total contributions: ${data.totalContributions}`);
+  console.log(`Days: ${data.dailyCounts.length}`);
+}
 
-mkdirSync("assets", { recursive: true });
-
-writeFileSync(OUTPUT, svg, "utf8");
-
-const best = getBestDay(data.days);
-
-console.log(`Generated: ${OUTPUT}`);
-console.log(`User: ${USER}`);
-console.log(`Total contributions: ${data.total}`);
-console.log(`Current streak: ${calculateStreak(data.days)} days`);
-console.log(`Best day: ${best.count} on ${best.date}`);
+main().catch((error) => {
+  console.error(error.message);
+  process.exitCode = 1;
+});
