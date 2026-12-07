@@ -44294,9 +44294,130 @@
     </text>
     </g>
 
+    <g>
+      <title>2026-12-07: 14 contributions</title>
+      
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#bbf7d0"
+          opacity="0">
+          +
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="2.730s; replay.click+2.730s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#d1d5db"
+          opacity="0">
+          :
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="2.785s; replay.click+2.785s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#d1d5db"
+          opacity="0">
+          :
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="2.840s; replay.click+2.840s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#14532d"
+          opacity="0">
+          .
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="2.895s; replay.click+2.895s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#bbf7d0"
+          opacity="0">
+          @
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="2.950s; replay.click+2.950s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#16a34a"
+          opacity="0">
+          +
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="3.005s; replay.click+3.005s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+        <text
+          x="1532"
+          y="299"
+          class="glyph"
+          fill="#d1d5db"
+          opacity="0">
+          :
+          <set
+            attributeName="opacity"
+            to="1"
+            begin="3.060s; replay.click+3.060s"
+            dur="0.075s"
+            fill="remove"/>
+        </text>
+      
+    <text
+      x="1532"
+      y="299"
+      class="glyph"
+      fill="#4ade80"
+      opacity="0">
+      +
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="3.155s; replay.click+3.155s"
+        fill="freeze"/>
+      <set
+        attributeName="opacity"
+        to="0"
+        begin="replay.click"/>
+    </text>
+    </g>
+
   <!-- Typed summary -->
   <text x="76" y="565" class="summary">
-    <tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.403s; replay.click+3.403s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">2<set attributeName="opacity" to="1" begin="3.438s; replay.click+3.438s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">5<set attributeName="opacity" to="1" begin="3.473s; replay.click+3.473s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.508s; replay.click+3.508s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">c<set attributeName="opacity" to="1" begin="3.543s; replay.click+3.543s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.578s; replay.click+3.578s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.613s; replay.click+3.613s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.648s; replay.click+3.648s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="3.683s; replay.click+3.683s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.718s; replay.click+3.718s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="3.753s; replay.click+3.753s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">u<set attributeName="opacity" to="1" begin="3.788s; replay.click+3.788s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.823s; replay.click+3.823s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.858s; replay.click+3.858s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.893s; replay.click+3.893s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.928s; replay.click+3.928s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="3.963s; replay.click+3.963s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.998s; replay.click+3.998s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.033s; replay.click+4.033s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.068s; replay.click+4.068s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.103s; replay.click+4.103s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.138s; replay.click+4.138s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.173s; replay.click+4.173s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.208s; replay.click+4.208s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">6<set attributeName="opacity" to="1" begin="4.243s; replay.click+4.243s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.278s; replay.click+4.278s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="4.313s; replay.click+4.313s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.348s; replay.click+4.348s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="4.383s; replay.click+4.383s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.418s; replay.click+4.418s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.453s; replay.click+4.453s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="4.488s; replay.click+4.488s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="4.523s; replay.click+4.523s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.558s; replay.click+4.558s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.593s; replay.click+4.593s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">k<set attributeName="opacity" to="1" begin="4.628s; replay.click+4.628s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.663s; replay.click+4.663s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.698s; replay.click+4.698s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.733s; replay.click+4.733s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.768s; replay.click+4.768s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.803s; replay.click+4.803s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.838s; replay.click+4.838s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.873s; replay.click+4.873s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="4.908s; replay.click+4.908s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.943s; replay.click+4.943s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.978s; replay.click+4.978s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="5.013s; replay.click+5.013s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.048s; replay.click+5.048s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="5.083s; replay.click+5.083s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="5.118s; replay.click+5.118s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="5.153s; replay.click+5.153s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.188s; replay.click+5.188s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">6<set attributeName="opacity" to="1" begin="5.223s; replay.click+5.223s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="5.258s; replay.click+5.258s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan>
+    <tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.405s; replay.click+3.405s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">3<set attributeName="opacity" to="1" begin="3.440s; replay.click+3.440s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">9<set attributeName="opacity" to="1" begin="3.475s; replay.click+3.475s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.510s; replay.click+3.510s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">c<set attributeName="opacity" to="1" begin="3.545s; replay.click+3.545s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.580s; replay.click+3.580s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.615s; replay.click+3.615s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.650s; replay.click+3.650s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="3.685s; replay.click+3.685s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.720s; replay.click+3.720s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="3.755s; replay.click+3.755s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">u<set attributeName="opacity" to="1" begin="3.790s; replay.click+3.790s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.825s; replay.click+3.825s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.860s; replay.click+3.860s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.895s; replay.click+3.895s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.930s; replay.click+3.930s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="3.965s; replay.click+3.965s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.000s; replay.click+4.000s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.035s; replay.click+4.035s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.070s; replay.click+4.070s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.105s; replay.click+4.105s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.140s; replay.click+4.140s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.175s; replay.click+4.175s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.210s; replay.click+4.210s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">7<set attributeName="opacity" to="1" begin="4.245s; replay.click+4.245s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.280s; replay.click+4.280s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="4.315s; replay.click+4.315s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.350s; replay.click+4.350s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="4.385s; replay.click+4.385s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.420s; replay.click+4.420s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.455s; replay.click+4.455s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="4.490s; replay.click+4.490s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="4.525s; replay.click+4.525s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.560s; replay.click+4.560s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.595s; replay.click+4.595s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">k<set attributeName="opacity" to="1" begin="4.630s; replay.click+4.630s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.665s; replay.click+4.665s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.700s; replay.click+4.700s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.735s; replay.click+4.735s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.770s; replay.click+4.770s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.805s; replay.click+4.805s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.840s; replay.click+4.840s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.875s; replay.click+4.875s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="4.910s; replay.click+4.910s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.945s; replay.click+4.945s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.980s; replay.click+4.980s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="5.015s; replay.click+5.015s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.050s; replay.click+5.050s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="5.085s; replay.click+5.085s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="5.120s; replay.click+5.120s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="5.155s; replay.click+5.155s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.190s; replay.click+5.190s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">6<set attributeName="opacity" to="1" begin="5.225s; replay.click+5.225s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="5.260s; replay.click+5.260s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan>
   </text>
 
   <!-- Contribution glyph legend -->
