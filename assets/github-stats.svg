@@ -45,14 +45,14 @@
       </text>
 
       <text x="28" y="135" class="value">
-        443
+        448
       </text>
       <text x="225" y="100" class="label">
         COMMITS
       </text>
 
       <text x="225" y="135" class="value">
-        436
+        441
       </text>
       <text x="422" y="100" class="label">
         PULL REQUESTS
