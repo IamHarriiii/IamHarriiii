@@ -79,58 +79,58 @@
 
   <!-- Month labels -->
   
-      <text x="160" y="218" class="month">
+      <text x="132" y="218" class="month">
         JAN
       </text>
 
-      <text x="300" y="218" class="month">
+      <text x="272" y="218" class="month">
         FEB
       </text>
 
-      <text x="412" y="218" class="month">
+      <text x="384" y="218" class="month">
         MAR
       </text>
 
-      <text x="524" y="218" class="month">
+      <text x="496" y="218" class="month">
         APR
       </text>
 
-      <text x="636" y="218" class="month">
+      <text x="608" y="218" class="month">
         MAY
       </text>
 
-      <text x="776" y="218" class="month">
+      <text x="748" y="218" class="month">
         JUN
       </text>
 
-      <text x="888" y="218" class="month">
+      <text x="860" y="218" class="month">
         JUL
       </text>
 
-      <text x="1000" y="218" class="month">
+      <text x="972" y="218" class="month">
         AUG
       </text>
 
-      <text x="1140" y="218" class="month">
+      <text x="1112" y="218" class="month">
         SEP
       </text>
 
-      <text x="1252" y="218" class="month">
+      <text x="1224" y="218" class="month">
         OCT
       </text>
 
-      <text x="1392" y="218" class="month">
+      <text x="1364" y="218" class="month">
         NOV
       </text>
 
-      <text x="1504" y="218" class="month">
+      <text x="1476" y="218" class="month">
         DEC
       </text>
 
   <!-- Animated daily contribution glyphs -->
   
     <g>
-      <title>2025-12-07: 0 contributions</title>
+      <title>2025-12-14: 0 contributions</title>
       
         <text
           x="76"
@@ -251,7 +251,7 @@
     </g>
 
     <g>
-      <title>2025-12-08: 0 contributions</title>
+      <title>2025-12-15: 0 contributions</title>
       
         <text
           x="76"
@@ -372,7 +372,7 @@
     </g>
 
     <g>
-      <title>2025-12-09: 0 contributions</title>
+      <title>2025-12-16: 0 contributions</title>
       
         <text
           x="76"
@@ -493,7 +493,7 @@
     </g>
 
     <g>
-      <title>2025-12-10: 0 contributions</title>
+      <title>2025-12-17: 0 contributions</title>
       
         <text
           x="76"
@@ -614,7 +614,7 @@
     </g>
 
     <g>
-      <title>2025-12-11: 0 contributions</title>
+      <title>2025-12-18: 0 contributions</title>
       
         <text
           x="76"
@@ -735,7 +735,7 @@
     </g>
 
     <g>
-      <title>2025-12-12: 0 contributions</title>
+      <title>2025-12-19: 0 contributions</title>
       
         <text
           x="76"
@@ -856,7 +856,7 @@
     </g>
 
     <g>
-      <title>2025-12-13: 0 contributions</title>
+      <title>2025-12-20: 0 contributions</title>
       
         <text
           x="76"
@@ -977,7 +977,7 @@
     </g>
 
     <g>
-      <title>2025-12-14: 0 contributions</title>
+      <title>2025-12-21: 0 contributions</title>
       
         <text
           x="104"
@@ -1098,7 +1098,7 @@
     </g>
 
     <g>
-      <title>2025-12-15: 0 contributions</title>
+      <title>2025-12-22: 0 contributions</title>
       
         <text
           x="104"
@@ -1219,7 +1219,7 @@
     </g>
 
     <g>
-      <title>2025-12-16: 0 contributions</title>
+      <title>2025-12-23: 0 contributions</title>
       
         <text
           x="104"
@@ -1340,7 +1340,7 @@
     </g>
 
     <g>
-      <title>2025-12-17: 0 contributions</title>
+      <title>2025-12-24: 0 contributions</title>
       
         <text
           x="104"
@@ -1461,7 +1461,7 @@
     </g>
 
     <g>
-      <title>2025-12-18: 0 contributions</title>
+      <title>2025-12-25: 0 contributions</title>
       
         <text
           x="104"
@@ -1582,7 +1582,7 @@
     </g>
 
     <g>
-      <title>2025-12-19: 0 contributions</title>
+      <title>2025-12-26: 0 contributions</title>
       
         <text
           x="104"
@@ -1703,7 +1703,7 @@
     </g>
 
     <g>
-      <title>2025-12-20: 0 contributions</title>
+      <title>2025-12-27: 0 contributions</title>
       
         <text
           x="104"
@@ -1824,7 +1824,7 @@
     </g>
 
     <g>
-      <title>2025-12-21: 0 contributions</title>
+      <title>2025-12-28: 0 contributions</title>
       
         <text
           x="132"
@@ -1945,7 +1945,7 @@
     </g>
 
     <g>
-      <title>2025-12-22: 0 contributions</title>
+      <title>2025-12-29: 0 contributions</title>
       
         <text
           x="132"
@@ -2066,7 +2066,7 @@
     </g>
 
     <g>
-      <title>2025-12-23: 0 contributions</title>
+      <title>2025-12-30: 0 contributions</title>
       
         <text
           x="132"
@@ -2187,7 +2187,7 @@
     </g>
 
     <g>
-      <title>2025-12-24: 0 contributions</title>
+      <title>2025-12-31: 0 contributions</title>
       
         <text
           x="132"
@@ -2308,7 +2308,7 @@
     </g>
 
     <g>
-      <title>2025-12-25: 0 contributions</title>
+      <title>2026-01-01: 0 contributions</title>
       
         <text
           x="132"
@@ -2429,7 +2429,7 @@
     </g>
 
     <g>
-      <title>2025-12-26: 0 contributions</title>
+      <title>2026-01-02: 18 contributions</title>
       
         <text
           x="132"
@@ -2534,9 +2534,9 @@
       x="132"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -2550,7 +2550,7 @@
     </g>
 
     <g>
-      <title>2025-12-27: 0 contributions</title>
+      <title>2026-01-03: 1 contributions</title>
       
         <text
           x="132"
@@ -2655,9 +2655,9 @@
       x="132"
       y="469"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -2671,7 +2671,7 @@
     </g>
 
     <g>
-      <title>2025-12-28: 0 contributions</title>
+      <title>2026-01-04: 0 contributions</title>
       
         <text
           x="160"
@@ -2792,7 +2792,7 @@
     </g>
 
     <g>
-      <title>2025-12-29: 0 contributions</title>
+      <title>2026-01-05: 0 contributions</title>
       
         <text
           x="160"
@@ -2913,7 +2913,7 @@
     </g>
 
     <g>
-      <title>2025-12-30: 0 contributions</title>
+      <title>2026-01-06: 0 contributions</title>
       
         <text
           x="160"
@@ -3034,7 +3034,7 @@
     </g>
 
     <g>
-      <title>2025-12-31: 0 contributions</title>
+      <title>2026-01-07: 0 contributions</title>
       
         <text
           x="160"
@@ -3155,7 +3155,7 @@
     </g>
 
     <g>
-      <title>2026-01-01: 0 contributions</title>
+      <title>2026-01-08: 0 contributions</title>
       
         <text
           x="160"
@@ -3276,7 +3276,7 @@
     </g>
 
     <g>
-      <title>2026-01-02: 18 contributions</title>
+      <title>2026-01-09: 0 contributions</title>
       
         <text
           x="160"
@@ -3381,9 +3381,9 @@
       x="160"
       y="435"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -3397,7 +3397,7 @@
     </g>
 
     <g>
-      <title>2026-01-03: 1 contributions</title>
+      <title>2026-01-10: 0 contributions</title>
       
         <text
           x="160"
@@ -3502,9 +3502,9 @@
       x="160"
       y="469"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -3518,7 +3518,7 @@
     </g>
 
     <g>
-      <title>2026-01-04: 0 contributions</title>
+      <title>2026-01-11: 0 contributions</title>
       
         <text
           x="188"
@@ -3639,7 +3639,7 @@
     </g>
 
     <g>
-      <title>2026-01-05: 0 contributions</title>
+      <title>2026-01-12: 0 contributions</title>
       
         <text
           x="188"
@@ -3760,7 +3760,7 @@
     </g>
 
     <g>
-      <title>2026-01-06: 0 contributions</title>
+      <title>2026-01-13: 0 contributions</title>
       
         <text
           x="188"
@@ -3881,7 +3881,7 @@
     </g>
 
     <g>
-      <title>2026-01-07: 0 contributions</title>
+      <title>2026-01-14: 0 contributions</title>
       
         <text
           x="188"
@@ -4002,7 +4002,7 @@
     </g>
 
     <g>
-      <title>2026-01-08: 0 contributions</title>
+      <title>2026-01-15: 60 contributions</title>
       
         <text
           x="188"
@@ -4107,9 +4107,9 @@
       x="188"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#14532d"
       opacity="0">
-      .
+      @
       <set
         attributeName="opacity"
         to="1"
@@ -4123,7 +4123,7 @@
     </g>
 
     <g>
-      <title>2026-01-09: 0 contributions</title>
+      <title>2026-01-16: 5 contributions</title>
       
         <text
           x="188"
@@ -4228,9 +4228,9 @@
       x="188"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -4244,7 +4244,7 @@
     </g>
 
     <g>
-      <title>2026-01-10: 0 contributions</title>
+      <title>2026-01-17: 4 contributions</title>
       
         <text
           x="188"
@@ -4349,9 +4349,9 @@
       x="188"
       y="469"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -4365,7 +4365,7 @@
     </g>
 
     <g>
-      <title>2026-01-11: 0 contributions</title>
+      <title>2026-01-18: 0 contributions</title>
       
         <text
           x="216"
@@ -4486,7 +4486,7 @@
     </g>
 
     <g>
-      <title>2026-01-12: 0 contributions</title>
+      <title>2026-01-19: 3 contributions</title>
       
         <text
           x="216"
@@ -4591,9 +4591,9 @@
       x="216"
       y="299"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -4607,7 +4607,7 @@
     </g>
 
     <g>
-      <title>2026-01-13: 0 contributions</title>
+      <title>2026-01-20: 12 contributions</title>
       
         <text
           x="216"
@@ -4712,9 +4712,9 @@
       x="216"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -4728,7 +4728,7 @@
     </g>
 
     <g>
-      <title>2026-01-14: 0 contributions</title>
+      <title>2026-01-21: 0 contributions</title>
       
         <text
           x="216"
@@ -4849,7 +4849,7 @@
     </g>
 
     <g>
-      <title>2026-01-15: 60 contributions</title>
+      <title>2026-01-22: 0 contributions</title>
       
         <text
           x="216"
@@ -4954,9 +4954,9 @@
       x="216"
       y="401"
       class="glyph"
-      fill="#14532d"
+      fill="#d1d5db"
       opacity="0">
-      @
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -4970,7 +4970,7 @@
     </g>
 
     <g>
-      <title>2026-01-16: 5 contributions</title>
+      <title>2026-01-23: 0 contributions</title>
       
         <text
           x="216"
@@ -5075,9 +5075,9 @@
       x="216"
       y="435"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -5091,7 +5091,7 @@
     </g>
 
     <g>
-      <title>2026-01-17: 4 contributions</title>
+      <title>2026-01-24: 0 contributions</title>
       
         <text
           x="216"
@@ -5196,9 +5196,9 @@
       x="216"
       y="469"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -5212,7 +5212,7 @@
     </g>
 
     <g>
-      <title>2026-01-18: 0 contributions</title>
+      <title>2026-01-25: 0 contributions</title>
       
         <text
           x="244"
@@ -5333,7 +5333,7 @@
     </g>
 
     <g>
-      <title>2026-01-19: 3 contributions</title>
+      <title>2026-01-26: 0 contributions</title>
       
         <text
           x="244"
@@ -5438,9 +5438,9 @@
       x="244"
       y="299"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -5454,7 +5454,7 @@
     </g>
 
     <g>
-      <title>2026-01-20: 12 contributions</title>
+      <title>2026-01-27: 0 contributions</title>
       
         <text
           x="244"
@@ -5559,9 +5559,9 @@
       x="244"
       y="333"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -5575,7 +5575,7 @@
     </g>
 
     <g>
-      <title>2026-01-21: 0 contributions</title>
+      <title>2026-01-28: 0 contributions</title>
       
         <text
           x="244"
@@ -5696,7 +5696,7 @@
     </g>
 
     <g>
-      <title>2026-01-22: 0 contributions</title>
+      <title>2026-01-29: 0 contributions</title>
       
         <text
           x="244"
@@ -5817,7 +5817,7 @@
     </g>
 
     <g>
-      <title>2026-01-23: 0 contributions</title>
+      <title>2026-01-30: 0 contributions</title>
       
         <text
           x="244"
@@ -5938,7 +5938,7 @@
     </g>
 
     <g>
-      <title>2026-01-24: 0 contributions</title>
+      <title>2026-01-31: 0 contributions</title>
       
         <text
           x="244"
@@ -6059,7 +6059,7 @@
     </g>
 
     <g>
-      <title>2026-01-25: 0 contributions</title>
+      <title>2026-02-01: 0 contributions</title>
       
         <text
           x="272"
@@ -6180,7 +6180,7 @@
     </g>
 
     <g>
-      <title>2026-01-26: 0 contributions</title>
+      <title>2026-02-02: 0 contributions</title>
       
         <text
           x="272"
@@ -6301,7 +6301,7 @@
     </g>
 
     <g>
-      <title>2026-01-27: 0 contributions</title>
+      <title>2026-02-03: 0 contributions</title>
       
         <text
           x="272"
@@ -6422,7 +6422,7 @@
     </g>
 
     <g>
-      <title>2026-01-28: 0 contributions</title>
+      <title>2026-02-04: 0 contributions</title>
       
         <text
           x="272"
@@ -6543,7 +6543,7 @@
     </g>
 
     <g>
-      <title>2026-01-29: 0 contributions</title>
+      <title>2026-02-05: 0 contributions</title>
       
         <text
           x="272"
@@ -6664,7 +6664,7 @@
     </g>
 
     <g>
-      <title>2026-01-30: 0 contributions</title>
+      <title>2026-02-06: 0 contributions</title>
       
         <text
           x="272"
@@ -6785,7 +6785,7 @@
     </g>
 
     <g>
-      <title>2026-01-31: 0 contributions</title>
+      <title>2026-02-07: 0 contributions</title>
       
         <text
           x="272"
@@ -6906,7 +6906,7 @@
     </g>
 
     <g>
-      <title>2026-02-01: 0 contributions</title>
+      <title>2026-02-08: 0 contributions</title>
       
         <text
           x="300"
@@ -7027,7 +7027,7 @@
     </g>
 
     <g>
-      <title>2026-02-02: 0 contributions</title>
+      <title>2026-02-09: 0 contributions</title>
       
         <text
           x="300"
@@ -7148,7 +7148,7 @@
     </g>
 
     <g>
-      <title>2026-02-03: 0 contributions</title>
+      <title>2026-02-10: 0 contributions</title>
       
         <text
           x="300"
@@ -7269,7 +7269,7 @@
     </g>
 
     <g>
-      <title>2026-02-04: 0 contributions</title>
+      <title>2026-02-11: 0 contributions</title>
       
         <text
           x="300"
@@ -7390,7 +7390,7 @@
     </g>
 
     <g>
-      <title>2026-02-05: 0 contributions</title>
+      <title>2026-02-12: 0 contributions</title>
       
         <text
           x="300"
@@ -7511,7 +7511,7 @@
     </g>
 
     <g>
-      <title>2026-02-06: 0 contributions</title>
+      <title>2026-02-13: 0 contributions</title>
       
         <text
           x="300"
@@ -7632,7 +7632,7 @@
     </g>
 
     <g>
-      <title>2026-02-07: 0 contributions</title>
+      <title>2026-02-14: 0 contributions</title>
       
         <text
           x="300"
@@ -7753,7 +7753,7 @@
     </g>
 
     <g>
-      <title>2026-02-08: 0 contributions</title>
+      <title>2026-02-15: 0 contributions</title>
       
         <text
           x="328"
@@ -7874,7 +7874,7 @@
     </g>
 
     <g>
-      <title>2026-02-09: 0 contributions</title>
+      <title>2026-02-16: 0 contributions</title>
       
         <text
           x="328"
@@ -7995,7 +7995,7 @@
     </g>
 
     <g>
-      <title>2026-02-10: 0 contributions</title>
+      <title>2026-02-17: 0 contributions</title>
       
         <text
           x="328"
@@ -8116,7 +8116,7 @@
     </g>
 
     <g>
-      <title>2026-02-11: 0 contributions</title>
+      <title>2026-02-18: 0 contributions</title>
       
         <text
           x="328"
@@ -8237,7 +8237,7 @@
     </g>
 
     <g>
-      <title>2026-02-12: 0 contributions</title>
+      <title>2026-02-19: 0 contributions</title>
       
         <text
           x="328"
@@ -8358,7 +8358,7 @@
     </g>
 
     <g>
-      <title>2026-02-13: 0 contributions</title>
+      <title>2026-02-20: 0 contributions</title>
       
         <text
           x="328"
@@ -8479,7 +8479,7 @@
     </g>
 
     <g>
-      <title>2026-02-14: 0 contributions</title>
+      <title>2026-02-21: 0 contributions</title>
       
         <text
           x="328"
@@ -8600,7 +8600,7 @@
     </g>
 
     <g>
-      <title>2026-02-15: 0 contributions</title>
+      <title>2026-02-22: 0 contributions</title>
       
         <text
           x="356"
@@ -8721,7 +8721,7 @@
     </g>
 
     <g>
-      <title>2026-02-16: 0 contributions</title>
+      <title>2026-02-23: 0 contributions</title>
       
         <text
           x="356"
@@ -8842,7 +8842,7 @@
     </g>
 
     <g>
-      <title>2026-02-17: 0 contributions</title>
+      <title>2026-02-24: 0 contributions</title>
       
         <text
           x="356"
@@ -8963,7 +8963,7 @@
     </g>
 
     <g>
-      <title>2026-02-18: 0 contributions</title>
+      <title>2026-02-25: 0 contributions</title>
       
         <text
           x="356"
@@ -9084,7 +9084,7 @@
     </g>
 
     <g>
-      <title>2026-02-19: 0 contributions</title>
+      <title>2026-02-26: 0 contributions</title>
       
         <text
           x="356"
@@ -9205,7 +9205,7 @@
     </g>
 
     <g>
-      <title>2026-02-20: 0 contributions</title>
+      <title>2026-02-27: 0 contributions</title>
       
         <text
           x="356"
@@ -9326,7 +9326,7 @@
     </g>
 
     <g>
-      <title>2026-02-21: 0 contributions</title>
+      <title>2026-02-28: 0 contributions</title>
       
         <text
           x="356"
@@ -9447,7 +9447,7 @@
     </g>
 
     <g>
-      <title>2026-02-22: 0 contributions</title>
+      <title>2026-03-01: 0 contributions</title>
       
         <text
           x="384"
@@ -9568,7 +9568,7 @@
     </g>
 
     <g>
-      <title>2026-02-23: 0 contributions</title>
+      <title>2026-03-02: 0 contributions</title>
       
         <text
           x="384"
@@ -9689,7 +9689,7 @@
     </g>
 
     <g>
-      <title>2026-02-24: 0 contributions</title>
+      <title>2026-03-03: 13 contributions</title>
       
         <text
           x="384"
@@ -9794,9 +9794,9 @@
       x="384"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -9810,7 +9810,7 @@
     </g>
 
     <g>
-      <title>2026-02-25: 0 contributions</title>
+      <title>2026-03-04: 14 contributions</title>
       
         <text
           x="384"
@@ -9915,9 +9915,9 @@
       x="384"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -9931,7 +9931,7 @@
     </g>
 
     <g>
-      <title>2026-02-26: 0 contributions</title>
+      <title>2026-03-05: 1 contributions</title>
       
         <text
           x="384"
@@ -10036,9 +10036,9 @@
       x="384"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -10052,7 +10052,7 @@
     </g>
 
     <g>
-      <title>2026-02-27: 0 contributions</title>
+      <title>2026-03-06: 0 contributions</title>
       
         <text
           x="384"
@@ -10173,7 +10173,7 @@
     </g>
 
     <g>
-      <title>2026-02-28: 0 contributions</title>
+      <title>2026-03-07: 0 contributions</title>
       
         <text
           x="384"
@@ -10294,7 +10294,7 @@
     </g>
 
     <g>
-      <title>2026-03-01: 0 contributions</title>
+      <title>2026-03-08: 0 contributions</title>
       
         <text
           x="412"
@@ -10415,7 +10415,7 @@
     </g>
 
     <g>
-      <title>2026-03-02: 0 contributions</title>
+      <title>2026-03-09: 0 contributions</title>
       
         <text
           x="412"
@@ -10536,7 +10536,7 @@
     </g>
 
     <g>
-      <title>2026-03-03: 13 contributions</title>
+      <title>2026-03-10: 0 contributions</title>
       
         <text
           x="412"
@@ -10641,9 +10641,9 @@
       x="412"
       y="333"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -10657,7 +10657,7 @@
     </g>
 
     <g>
-      <title>2026-03-04: 14 contributions</title>
+      <title>2026-03-11: 0 contributions</title>
       
         <text
           x="412"
@@ -10762,9 +10762,9 @@
       x="412"
       y="367"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -10778,7 +10778,7 @@
     </g>
 
     <g>
-      <title>2026-03-05: 1 contributions</title>
+      <title>2026-03-12: 4 contributions</title>
       
         <text
           x="412"
@@ -10899,7 +10899,7 @@
     </g>
 
     <g>
-      <title>2026-03-06: 0 contributions</title>
+      <title>2026-03-13: 0 contributions</title>
       
         <text
           x="412"
@@ -11020,7 +11020,7 @@
     </g>
 
     <g>
-      <title>2026-03-07: 0 contributions</title>
+      <title>2026-03-14: 0 contributions</title>
       
         <text
           x="412"
@@ -11141,7 +11141,7 @@
     </g>
 
     <g>
-      <title>2026-03-08: 0 contributions</title>
+      <title>2026-03-15: 0 contributions</title>
       
         <text
           x="440"
@@ -11262,7 +11262,7 @@
     </g>
 
     <g>
-      <title>2026-03-09: 0 contributions</title>
+      <title>2026-03-16: 0 contributions</title>
       
         <text
           x="440"
@@ -11383,7 +11383,7 @@
     </g>
 
     <g>
-      <title>2026-03-10: 0 contributions</title>
+      <title>2026-03-17: 0 contributions</title>
       
         <text
           x="440"
@@ -11504,7 +11504,7 @@
     </g>
 
     <g>
-      <title>2026-03-11: 0 contributions</title>
+      <title>2026-03-18: 0 contributions</title>
       
         <text
           x="440"
@@ -11625,7 +11625,7 @@
     </g>
 
     <g>
-      <title>2026-03-12: 4 contributions</title>
+      <title>2026-03-19: 0 contributions</title>
       
         <text
           x="440"
@@ -11730,9 +11730,9 @@
       x="440"
       y="401"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -11746,7 +11746,7 @@
     </g>
 
     <g>
-      <title>2026-03-13: 0 contributions</title>
+      <title>2026-03-20: 0 contributions</title>
       
         <text
           x="440"
@@ -11867,7 +11867,7 @@
     </g>
 
     <g>
-      <title>2026-03-14: 0 contributions</title>
+      <title>2026-03-21: 0 contributions</title>
       
         <text
           x="440"
@@ -11988,7 +11988,7 @@
     </g>
 
     <g>
-      <title>2026-03-15: 0 contributions</title>
+      <title>2026-03-22: 27 contributions</title>
       
         <text
           x="468"
@@ -12093,9 +12093,9 @@
       x="468"
       y="265"
       class="glyph"
-      fill="#d1d5db"
+      fill="#16a34a"
       opacity="0">
-      .
+      #
       <set
         attributeName="opacity"
         to="1"
@@ -12109,7 +12109,7 @@
     </g>
 
     <g>
-      <title>2026-03-16: 0 contributions</title>
+      <title>2026-03-23: 0 contributions</title>
       
         <text
           x="468"
@@ -12230,7 +12230,7 @@
     </g>
 
     <g>
-      <title>2026-03-17: 0 contributions</title>
+      <title>2026-03-24: 0 contributions</title>
       
         <text
           x="468"
@@ -12351,7 +12351,7 @@
     </g>
 
     <g>
-      <title>2026-03-18: 0 contributions</title>
+      <title>2026-03-25: 0 contributions</title>
       
         <text
           x="468"
@@ -12472,7 +12472,7 @@
     </g>
 
     <g>
-      <title>2026-03-19: 0 contributions</title>
+      <title>2026-03-26: 0 contributions</title>
       
         <text
           x="468"
@@ -12593,7 +12593,7 @@
     </g>
 
     <g>
-      <title>2026-03-20: 0 contributions</title>
+      <title>2026-03-27: 0 contributions</title>
       
         <text
           x="468"
@@ -12714,7 +12714,7 @@
     </g>
 
     <g>
-      <title>2026-03-21: 0 contributions</title>
+      <title>2026-03-28: 0 contributions</title>
       
         <text
           x="468"
@@ -12835,7 +12835,7 @@
     </g>
 
     <g>
-      <title>2026-03-22: 27 contributions</title>
+      <title>2026-03-29: 21 contributions</title>
       
         <text
           x="496"
@@ -12956,7 +12956,7 @@
     </g>
 
     <g>
-      <title>2026-03-23: 0 contributions</title>
+      <title>2026-03-30: 0 contributions</title>
       
         <text
           x="496"
@@ -13077,7 +13077,7 @@
     </g>
 
     <g>
-      <title>2026-03-24: 0 contributions</title>
+      <title>2026-03-31: 0 contributions</title>
       
         <text
           x="496"
@@ -13198,7 +13198,7 @@
     </g>
 
     <g>
-      <title>2026-03-25: 0 contributions</title>
+      <title>2026-04-01: 9 contributions</title>
       
         <text
           x="496"
@@ -13303,9 +13303,9 @@
       x="496"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -13319,7 +13319,7 @@
     </g>
 
     <g>
-      <title>2026-03-26: 0 contributions</title>
+      <title>2026-04-02: 10 contributions</title>
       
         <text
           x="496"
@@ -13424,9 +13424,9 @@
       x="496"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -13440,7 +13440,7 @@
     </g>
 
     <g>
-      <title>2026-03-27: 0 contributions</title>
+      <title>2026-04-03: 2 contributions</title>
       
         <text
           x="496"
@@ -13545,9 +13545,9 @@
       x="496"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -13561,7 +13561,7 @@
     </g>
 
     <g>
-      <title>2026-03-28: 0 contributions</title>
+      <title>2026-04-04: 3 contributions</title>
       
         <text
           x="496"
@@ -13666,9 +13666,9 @@
       x="496"
       y="469"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -13682,7 +13682,7 @@
     </g>
 
     <g>
-      <title>2026-03-29: 21 contributions</title>
+      <title>2026-04-05: 3 contributions</title>
       
         <text
           x="524"
@@ -13787,9 +13787,9 @@
       x="524"
       y="265"
       class="glyph"
-      fill="#16a34a"
+      fill="#bbf7d0"
       opacity="0">
-      #
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -13803,7 +13803,7 @@
     </g>
 
     <g>
-      <title>2026-03-30: 0 contributions</title>
+      <title>2026-04-06: 2 contributions</title>
       
         <text
           x="524"
@@ -13908,9 +13908,9 @@
       x="524"
       y="299"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -13924,7 +13924,7 @@
     </g>
 
     <g>
-      <title>2026-03-31: 0 contributions</title>
+      <title>2026-04-07: 1 contributions</title>
       
         <text
           x="524"
@@ -14029,9 +14029,9 @@
       x="524"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -14045,7 +14045,7 @@
     </g>
 
     <g>
-      <title>2026-04-01: 9 contributions</title>
+      <title>2026-04-08: 1 contributions</title>
       
         <text
           x="524"
@@ -14166,7 +14166,7 @@
     </g>
 
     <g>
-      <title>2026-04-02: 10 contributions</title>
+      <title>2026-04-09: 0 contributions</title>
       
         <text
           x="524"
@@ -14271,9 +14271,9 @@
       x="524"
       y="401"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -14287,7 +14287,7 @@
     </g>
 
     <g>
-      <title>2026-04-03: 2 contributions</title>
+      <title>2026-04-10: 0 contributions</title>
       
         <text
           x="524"
@@ -14392,9 +14392,9 @@
       x="524"
       y="435"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -14408,7 +14408,7 @@
     </g>
 
     <g>
-      <title>2026-04-04: 3 contributions</title>
+      <title>2026-04-11: 17 contributions</title>
       
         <text
           x="524"
@@ -14513,9 +14513,9 @@
       x="524"
       y="469"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#4ade80"
       opacity="0">
-      :
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -14529,7 +14529,7 @@
     </g>
 
     <g>
-      <title>2026-04-05: 3 contributions</title>
+      <title>2026-04-12: 2 contributions</title>
       
         <text
           x="552"
@@ -14650,7 +14650,7 @@
     </g>
 
     <g>
-      <title>2026-04-06: 2 contributions</title>
+      <title>2026-04-13: 16 contributions</title>
       
         <text
           x="552"
@@ -14755,9 +14755,9 @@
       x="552"
       y="299"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#4ade80"
       opacity="0">
-      :
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -14771,7 +14771,7 @@
     </g>
 
     <g>
-      <title>2026-04-07: 1 contributions</title>
+      <title>2026-04-14: 4 contributions</title>
       
         <text
           x="552"
@@ -14892,7 +14892,7 @@
     </g>
 
     <g>
-      <title>2026-04-08: 1 contributions</title>
+      <title>2026-04-15: 6 contributions</title>
       
         <text
           x="552"
@@ -15013,7 +15013,7 @@
     </g>
 
     <g>
-      <title>2026-04-09: 0 contributions</title>
+      <title>2026-04-16: 38 contributions</title>
       
         <text
           x="552"
@@ -15118,9 +15118,9 @@
       x="552"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#14532d"
       opacity="0">
-      .
+      @
       <set
         attributeName="opacity"
         to="1"
@@ -15134,7 +15134,7 @@
     </g>
 
     <g>
-      <title>2026-04-10: 0 contributions</title>
+      <title>2026-04-17: 0 contributions</title>
       
         <text
           x="552"
@@ -15255,7 +15255,7 @@
     </g>
 
     <g>
-      <title>2026-04-11: 17 contributions</title>
+      <title>2026-04-18: 0 contributions</title>
       
         <text
           x="552"
@@ -15360,9 +15360,9 @@
       x="552"
       y="469"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15376,7 +15376,7 @@
     </g>
 
     <g>
-      <title>2026-04-12: 2 contributions</title>
+      <title>2026-04-19: 0 contributions</title>
       
         <text
           x="580"
@@ -15481,9 +15481,9 @@
       x="580"
       y="265"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15497,7 +15497,7 @@
     </g>
 
     <g>
-      <title>2026-04-13: 16 contributions</title>
+      <title>2026-04-20: 0 contributions</title>
       
         <text
           x="580"
@@ -15602,9 +15602,9 @@
       x="580"
       y="299"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15618,7 +15618,7 @@
     </g>
 
     <g>
-      <title>2026-04-14: 4 contributions</title>
+      <title>2026-04-21: 0 contributions</title>
       
         <text
           x="580"
@@ -15723,9 +15723,9 @@
       x="580"
       y="333"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15739,7 +15739,7 @@
     </g>
 
     <g>
-      <title>2026-04-15: 6 contributions</title>
+      <title>2026-04-22: 0 contributions</title>
       
         <text
           x="580"
@@ -15844,9 +15844,9 @@
       x="580"
       y="367"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15860,7 +15860,7 @@
     </g>
 
     <g>
-      <title>2026-04-16: 38 contributions</title>
+      <title>2026-04-23: 0 contributions</title>
       
         <text
           x="580"
@@ -15965,9 +15965,9 @@
       x="580"
       y="401"
       class="glyph"
-      fill="#14532d"
+      fill="#d1d5db"
       opacity="0">
-      @
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -15981,7 +15981,7 @@
     </g>
 
     <g>
-      <title>2026-04-17: 0 contributions</title>
+      <title>2026-04-24: 0 contributions</title>
       
         <text
           x="580"
@@ -16102,7 +16102,7 @@
     </g>
 
     <g>
-      <title>2026-04-18: 0 contributions</title>
+      <title>2026-04-25: 0 contributions</title>
       
         <text
           x="580"
@@ -16223,7 +16223,7 @@
     </g>
 
     <g>
-      <title>2026-04-19: 0 contributions</title>
+      <title>2026-04-26: 0 contributions</title>
       
         <text
           x="608"
@@ -16344,7 +16344,7 @@
     </g>
 
     <g>
-      <title>2026-04-20: 0 contributions</title>
+      <title>2026-04-27: 0 contributions</title>
       
         <text
           x="608"
@@ -16465,7 +16465,7 @@
     </g>
 
     <g>
-      <title>2026-04-21: 0 contributions</title>
+      <title>2026-04-28: 0 contributions</title>
       
         <text
           x="608"
@@ -16586,7 +16586,7 @@
     </g>
 
     <g>
-      <title>2026-04-22: 0 contributions</title>
+      <title>2026-04-29: 0 contributions</title>
       
         <text
           x="608"
@@ -16707,7 +16707,7 @@
     </g>
 
     <g>
-      <title>2026-04-23: 0 contributions</title>
+      <title>2026-04-30: 0 contributions</title>
       
         <text
           x="608"
@@ -16828,7 +16828,7 @@
     </g>
 
     <g>
-      <title>2026-04-24: 0 contributions</title>
+      <title>2026-05-01: 0 contributions</title>
       
         <text
           x="608"
@@ -16949,7 +16949,7 @@
     </g>
 
     <g>
-      <title>2026-04-25: 0 contributions</title>
+      <title>2026-05-02: 0 contributions</title>
       
         <text
           x="608"
@@ -17070,7 +17070,7 @@
     </g>
 
     <g>
-      <title>2026-04-26: 0 contributions</title>
+      <title>2026-05-03: 0 contributions</title>
       
         <text
           x="636"
@@ -17191,7 +17191,7 @@
     </g>
 
     <g>
-      <title>2026-04-27: 0 contributions</title>
+      <title>2026-05-04: 0 contributions</title>
       
         <text
           x="636"
@@ -17312,7 +17312,7 @@
     </g>
 
     <g>
-      <title>2026-04-28: 0 contributions</title>
+      <title>2026-05-05: 0 contributions</title>
       
         <text
           x="636"
@@ -17433,7 +17433,7 @@
     </g>
 
     <g>
-      <title>2026-04-29: 0 contributions</title>
+      <title>2026-05-06: 0 contributions</title>
       
         <text
           x="636"
@@ -17554,7 +17554,7 @@
     </g>
 
     <g>
-      <title>2026-04-30: 0 contributions</title>
+      <title>2026-05-07: 0 contributions</title>
       
         <text
           x="636"
@@ -17675,7 +17675,7 @@
     </g>
 
     <g>
-      <title>2026-05-01: 0 contributions</title>
+      <title>2026-05-08: 0 contributions</title>
       
         <text
           x="636"
@@ -17796,7 +17796,7 @@
     </g>
 
     <g>
-      <title>2026-05-02: 0 contributions</title>
+      <title>2026-05-09: 0 contributions</title>
       
         <text
           x="636"
@@ -17917,7 +17917,7 @@
     </g>
 
     <g>
-      <title>2026-05-03: 0 contributions</title>
+      <title>2026-05-10: 0 contributions</title>
       
         <text
           x="664"
@@ -18038,7 +18038,7 @@
     </g>
 
     <g>
-      <title>2026-05-04: 0 contributions</title>
+      <title>2026-05-11: 0 contributions</title>
       
         <text
           x="664"
@@ -18159,7 +18159,7 @@
     </g>
 
     <g>
-      <title>2026-05-05: 0 contributions</title>
+      <title>2026-05-12: 0 contributions</title>
       
         <text
           x="664"
@@ -18280,7 +18280,7 @@
     </g>
 
     <g>
-      <title>2026-05-06: 0 contributions</title>
+      <title>2026-05-13: 0 contributions</title>
       
         <text
           x="664"
@@ -18401,7 +18401,7 @@
     </g>
 
     <g>
-      <title>2026-05-07: 0 contributions</title>
+      <title>2026-05-14: 0 contributions</title>
       
         <text
           x="664"
@@ -18522,7 +18522,7 @@
     </g>
 
     <g>
-      <title>2026-05-08: 0 contributions</title>
+      <title>2026-05-15: 0 contributions</title>
       
         <text
           x="664"
@@ -18643,7 +18643,7 @@
     </g>
 
     <g>
-      <title>2026-05-09: 0 contributions</title>
+      <title>2026-05-16: 0 contributions</title>
       
         <text
           x="664"
@@ -18764,7 +18764,7 @@
     </g>
 
     <g>
-      <title>2026-05-10: 0 contributions</title>
+      <title>2026-05-17: 0 contributions</title>
       
         <text
           x="692"
@@ -18885,7 +18885,7 @@
     </g>
 
     <g>
-      <title>2026-05-11: 0 contributions</title>
+      <title>2026-05-18: 0 contributions</title>
       
         <text
           x="692"
@@ -19006,7 +19006,7 @@
     </g>
 
     <g>
-      <title>2026-05-12: 0 contributions</title>
+      <title>2026-05-19: 0 contributions</title>
       
         <text
           x="692"
@@ -19127,7 +19127,7 @@
     </g>
 
     <g>
-      <title>2026-05-13: 0 contributions</title>
+      <title>2026-05-20: 0 contributions</title>
       
         <text
           x="692"
@@ -19248,7 +19248,7 @@
     </g>
 
     <g>
-      <title>2026-05-14: 0 contributions</title>
+      <title>2026-05-21: 0 contributions</title>
       
         <text
           x="692"
@@ -19369,7 +19369,7 @@
     </g>
 
     <g>
-      <title>2026-05-15: 0 contributions</title>
+      <title>2026-05-22: 0 contributions</title>
       
         <text
           x="692"
@@ -19490,7 +19490,7 @@
     </g>
 
     <g>
-      <title>2026-05-16: 0 contributions</title>
+      <title>2026-05-23: 0 contributions</title>
       
         <text
           x="692"
@@ -19611,7 +19611,7 @@
     </g>
 
     <g>
-      <title>2026-05-17: 0 contributions</title>
+      <title>2026-05-24: 0 contributions</title>
       
         <text
           x="720"
@@ -19732,7 +19732,7 @@
     </g>
 
     <g>
-      <title>2026-05-18: 0 contributions</title>
+      <title>2026-05-25: 0 contributions</title>
       
         <text
           x="720"
@@ -19853,7 +19853,7 @@
     </g>
 
     <g>
-      <title>2026-05-19: 0 contributions</title>
+      <title>2026-05-26: 0 contributions</title>
       
         <text
           x="720"
@@ -19974,7 +19974,7 @@
     </g>
 
     <g>
-      <title>2026-05-20: 0 contributions</title>
+      <title>2026-05-27: 8 contributions</title>
       
         <text
           x="720"
@@ -20079,9 +20079,9 @@
       x="720"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -20095,7 +20095,7 @@
     </g>
 
     <g>
-      <title>2026-05-21: 0 contributions</title>
+      <title>2026-05-28: 2 contributions</title>
       
         <text
           x="720"
@@ -20200,9 +20200,9 @@
       x="720"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -20216,7 +20216,7 @@
     </g>
 
     <g>
-      <title>2026-05-22: 0 contributions</title>
+      <title>2026-05-29: 3 contributions</title>
       
         <text
           x="720"
@@ -20321,9 +20321,9 @@
       x="720"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -20337,7 +20337,7 @@
     </g>
 
     <g>
-      <title>2026-05-23: 0 contributions</title>
+      <title>2026-05-30: 4 contributions</title>
       
         <text
           x="720"
@@ -20442,9 +20442,9 @@
       x="720"
       y="469"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -20458,7 +20458,7 @@
     </g>
 
     <g>
-      <title>2026-05-24: 0 contributions</title>
+      <title>2026-05-31: 0 contributions</title>
       
         <text
           x="748"
@@ -20579,7 +20579,7 @@
     </g>
 
     <g>
-      <title>2026-05-25: 0 contributions</title>
+      <title>2026-06-01: 0 contributions</title>
       
         <text
           x="748"
@@ -20700,7 +20700,7 @@
     </g>
 
     <g>
-      <title>2026-05-26: 0 contributions</title>
+      <title>2026-06-02: 0 contributions</title>
       
         <text
           x="748"
@@ -20821,7 +20821,7 @@
     </g>
 
     <g>
-      <title>2026-05-27: 8 contributions</title>
+      <title>2026-06-03: 0 contributions</title>
       
         <text
           x="748"
@@ -20926,9 +20926,9 @@
       x="748"
       y="367"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -20942,7 +20942,7 @@
     </g>
 
     <g>
-      <title>2026-05-28: 2 contributions</title>
+      <title>2026-06-04: 0 contributions</title>
       
         <text
           x="748"
@@ -21047,9 +21047,9 @@
       x="748"
       y="401"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -21063,7 +21063,7 @@
     </g>
 
     <g>
-      <title>2026-05-29: 3 contributions</title>
+      <title>2026-06-05: 0 contributions</title>
       
         <text
           x="748"
@@ -21168,9 +21168,9 @@
       x="748"
       y="435"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -21184,7 +21184,7 @@
     </g>
 
     <g>
-      <title>2026-05-30: 4 contributions</title>
+      <title>2026-06-06: 0 contributions</title>
       
         <text
           x="748"
@@ -21289,9 +21289,9 @@
       x="748"
       y="469"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -21305,7 +21305,7 @@
     </g>
 
     <g>
-      <title>2026-05-31: 0 contributions</title>
+      <title>2026-06-07: 0 contributions</title>
       
         <text
           x="776"
@@ -21426,7 +21426,7 @@
     </g>
 
     <g>
-      <title>2026-06-01: 0 contributions</title>
+      <title>2026-06-08: 0 contributions</title>
       
         <text
           x="776"
@@ -21547,7 +21547,7 @@
     </g>
 
     <g>
-      <title>2026-06-02: 0 contributions</title>
+      <title>2026-06-09: 0 contributions</title>
       
         <text
           x="776"
@@ -21668,7 +21668,7 @@
     </g>
 
     <g>
-      <title>2026-06-03: 0 contributions</title>
+      <title>2026-06-10: 2 contributions</title>
       
         <text
           x="776"
@@ -21773,9 +21773,9 @@
       x="776"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -21789,7 +21789,7 @@
     </g>
 
     <g>
-      <title>2026-06-04: 0 contributions</title>
+      <title>2026-06-11: 0 contributions</title>
       
         <text
           x="776"
@@ -21910,7 +21910,7 @@
     </g>
 
     <g>
-      <title>2026-06-05: 0 contributions</title>
+      <title>2026-06-12: 0 contributions</title>
       
         <text
           x="776"
@@ -22031,7 +22031,7 @@
     </g>
 
     <g>
-      <title>2026-06-06: 0 contributions</title>
+      <title>2026-06-13: 0 contributions</title>
       
         <text
           x="776"
@@ -22152,7 +22152,7 @@
     </g>
 
     <g>
-      <title>2026-06-07: 0 contributions</title>
+      <title>2026-06-14: 0 contributions</title>
       
         <text
           x="804"
@@ -22273,7 +22273,7 @@
     </g>
 
     <g>
-      <title>2026-06-08: 0 contributions</title>
+      <title>2026-06-15: 0 contributions</title>
       
         <text
           x="804"
@@ -22394,7 +22394,7 @@
     </g>
 
     <g>
-      <title>2026-06-09: 0 contributions</title>
+      <title>2026-06-16: 3 contributions</title>
       
         <text
           x="804"
@@ -22499,9 +22499,9 @@
       x="804"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -22515,7 +22515,7 @@
     </g>
 
     <g>
-      <title>2026-06-10: 2 contributions</title>
+      <title>2026-06-17: 0 contributions</title>
       
         <text
           x="804"
@@ -22620,9 +22620,9 @@
       x="804"
       y="367"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -22636,7 +22636,7 @@
     </g>
 
     <g>
-      <title>2026-06-11: 0 contributions</title>
+      <title>2026-06-18: 0 contributions</title>
       
         <text
           x="804"
@@ -22757,7 +22757,7 @@
     </g>
 
     <g>
-      <title>2026-06-12: 0 contributions</title>
+      <title>2026-06-19: 0 contributions</title>
       
         <text
           x="804"
@@ -22878,7 +22878,7 @@
     </g>
 
     <g>
-      <title>2026-06-13: 0 contributions</title>
+      <title>2026-06-20: 0 contributions</title>
       
         <text
           x="804"
@@ -22999,7 +22999,7 @@
     </g>
 
     <g>
-      <title>2026-06-14: 0 contributions</title>
+      <title>2026-06-21: 0 contributions</title>
       
         <text
           x="832"
@@ -23120,7 +23120,7 @@
     </g>
 
     <g>
-      <title>2026-06-15: 0 contributions</title>
+      <title>2026-06-22: 0 contributions</title>
       
         <text
           x="832"
@@ -23241,7 +23241,7 @@
     </g>
 
     <g>
-      <title>2026-06-16: 3 contributions</title>
+      <title>2026-06-23: 0 contributions</title>
       
         <text
           x="832"
@@ -23346,9 +23346,9 @@
       x="832"
       y="333"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -23362,7 +23362,7 @@
     </g>
 
     <g>
-      <title>2026-06-17: 0 contributions</title>
+      <title>2026-06-24: 0 contributions</title>
       
         <text
           x="832"
@@ -23483,7 +23483,7 @@
     </g>
 
     <g>
-      <title>2026-06-18: 0 contributions</title>
+      <title>2026-06-25: 0 contributions</title>
       
         <text
           x="832"
@@ -23604,7 +23604,7 @@
     </g>
 
     <g>
-      <title>2026-06-19: 0 contributions</title>
+      <title>2026-06-26: 0 contributions</title>
       
         <text
           x="832"
@@ -23725,7 +23725,7 @@
     </g>
 
     <g>
-      <title>2026-06-20: 0 contributions</title>
+      <title>2026-06-27: 0 contributions</title>
       
         <text
           x="832"
@@ -23846,7 +23846,7 @@
     </g>
 
     <g>
-      <title>2026-06-21: 0 contributions</title>
+      <title>2026-06-28: 0 contributions</title>
       
         <text
           x="860"
@@ -23967,7 +23967,7 @@
     </g>
 
     <g>
-      <title>2026-06-22: 0 contributions</title>
+      <title>2026-06-29: 0 contributions</title>
       
         <text
           x="860"
@@ -24088,7 +24088,7 @@
     </g>
 
     <g>
-      <title>2026-06-23: 0 contributions</title>
+      <title>2026-06-30: 0 contributions</title>
       
         <text
           x="860"
@@ -24209,7 +24209,7 @@
     </g>
 
     <g>
-      <title>2026-06-24: 0 contributions</title>
+      <title>2026-07-01: 0 contributions</title>
       
         <text
           x="860"
@@ -24330,7 +24330,7 @@
     </g>
 
     <g>
-      <title>2026-06-25: 0 contributions</title>
+      <title>2026-07-02: 0 contributions</title>
       
         <text
           x="860"
@@ -24451,7 +24451,7 @@
     </g>
 
     <g>
-      <title>2026-06-26: 0 contributions</title>
+      <title>2026-07-03: 0 contributions</title>
       
         <text
           x="860"
@@ -24572,7 +24572,7 @@
     </g>
 
     <g>
-      <title>2026-06-27: 0 contributions</title>
+      <title>2026-07-04: 0 contributions</title>
       
         <text
           x="860"
@@ -24693,7 +24693,7 @@
     </g>
 
     <g>
-      <title>2026-06-28: 0 contributions</title>
+      <title>2026-07-05: 0 contributions</title>
       
         <text
           x="888"
@@ -24814,7 +24814,7 @@
     </g>
 
     <g>
-      <title>2026-06-29: 0 contributions</title>
+      <title>2026-07-06: 0 contributions</title>
       
         <text
           x="888"
@@ -24935,7 +24935,7 @@
     </g>
 
     <g>
-      <title>2026-06-30: 0 contributions</title>
+      <title>2026-07-07: 0 contributions</title>
       
         <text
           x="888"
@@ -25056,7 +25056,7 @@
     </g>
 
     <g>
-      <title>2026-07-01: 0 contributions</title>
+      <title>2026-07-08: 0 contributions</title>
       
         <text
           x="888"
@@ -25177,7 +25177,7 @@
     </g>
 
     <g>
-      <title>2026-07-02: 0 contributions</title>
+      <title>2026-07-09: 0 contributions</title>
       
         <text
           x="888"
@@ -25298,7 +25298,7 @@
     </g>
 
     <g>
-      <title>2026-07-03: 0 contributions</title>
+      <title>2026-07-10: 0 contributions</title>
       
         <text
           x="888"
@@ -25419,7 +25419,7 @@
     </g>
 
     <g>
-      <title>2026-07-04: 0 contributions</title>
+      <title>2026-07-11: 0 contributions</title>
       
         <text
           x="888"
@@ -25540,7 +25540,7 @@
     </g>
 
     <g>
-      <title>2026-07-05: 0 contributions</title>
+      <title>2026-07-12: 0 contributions</title>
       
         <text
           x="916"
@@ -25661,7 +25661,7 @@
     </g>
 
     <g>
-      <title>2026-07-06: 0 contributions</title>
+      <title>2026-07-13: 0 contributions</title>
       
         <text
           x="916"
@@ -25782,7 +25782,7 @@
     </g>
 
     <g>
-      <title>2026-07-07: 0 contributions</title>
+      <title>2026-07-14: 0 contributions</title>
       
         <text
           x="916"
@@ -25903,7 +25903,7 @@
     </g>
 
     <g>
-      <title>2026-07-08: 0 contributions</title>
+      <title>2026-07-15: 10 contributions</title>
       
         <text
           x="916"
@@ -26008,9 +26008,9 @@
       x="916"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -26024,7 +26024,7 @@
     </g>
 
     <g>
-      <title>2026-07-09: 0 contributions</title>
+      <title>2026-07-16: 2 contributions</title>
       
         <text
           x="916"
@@ -26129,9 +26129,9 @@
       x="916"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -26145,7 +26145,7 @@
     </g>
 
     <g>
-      <title>2026-07-10: 0 contributions</title>
+      <title>2026-07-17: 2 contributions</title>
       
         <text
           x="916"
@@ -26250,9 +26250,9 @@
       x="916"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -26266,7 +26266,7 @@
     </g>
 
     <g>
-      <title>2026-07-11: 0 contributions</title>
+      <title>2026-07-18: 0 contributions</title>
       
         <text
           x="916"
@@ -26387,7 +26387,7 @@
     </g>
 
     <g>
-      <title>2026-07-12: 0 contributions</title>
+      <title>2026-07-19: 0 contributions</title>
       
         <text
           x="944"
@@ -26508,7 +26508,7 @@
     </g>
 
     <g>
-      <title>2026-07-13: 0 contributions</title>
+      <title>2026-07-20: 3 contributions</title>
       
         <text
           x="944"
@@ -26613,9 +26613,9 @@
       x="944"
       y="299"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -26629,7 +26629,7 @@
     </g>
 
     <g>
-      <title>2026-07-14: 0 contributions</title>
+      <title>2026-07-21: 7 contributions</title>
       
         <text
           x="944"
@@ -26734,9 +26734,9 @@
       x="944"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -26750,7 +26750,7 @@
     </g>
 
     <g>
-      <title>2026-07-15: 10 contributions</title>
+      <title>2026-07-22: 0 contributions</title>
       
         <text
           x="944"
@@ -26855,9 +26855,9 @@
       x="944"
       y="367"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -26871,7 +26871,7 @@
     </g>
 
     <g>
-      <title>2026-07-16: 2 contributions</title>
+      <title>2026-07-23: 0 contributions</title>
       
         <text
           x="944"
@@ -26976,9 +26976,9 @@
       x="944"
       y="401"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -26992,7 +26992,7 @@
     </g>
 
     <g>
-      <title>2026-07-17: 2 contributions</title>
+      <title>2026-07-24: 0 contributions</title>
       
         <text
           x="944"
@@ -27097,9 +27097,9 @@
       x="944"
       y="435"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -27113,7 +27113,7 @@
     </g>
 
     <g>
-      <title>2026-07-18: 0 contributions</title>
+      <title>2026-07-25: 0 contributions</title>
       
         <text
           x="944"
@@ -27234,7 +27234,7 @@
     </g>
 
     <g>
-      <title>2026-07-19: 0 contributions</title>
+      <title>2026-07-26: 0 contributions</title>
       
         <text
           x="972"
@@ -27355,7 +27355,7 @@
     </g>
 
     <g>
-      <title>2026-07-20: 3 contributions</title>
+      <title>2026-07-27: 0 contributions</title>
       
         <text
           x="972"
@@ -27460,9 +27460,9 @@
       x="972"
       y="299"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -27476,7 +27476,7 @@
     </g>
 
     <g>
-      <title>2026-07-21: 7 contributions</title>
+      <title>2026-07-28: 0 contributions</title>
       
         <text
           x="972"
@@ -27581,9 +27581,9 @@
       x="972"
       y="333"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -27597,7 +27597,7 @@
     </g>
 
     <g>
-      <title>2026-07-22: 0 contributions</title>
+      <title>2026-07-29: 0 contributions</title>
       
         <text
           x="972"
@@ -27718,7 +27718,7 @@
     </g>
 
     <g>
-      <title>2026-07-23: 0 contributions</title>
+      <title>2026-07-30: 0 contributions</title>
       
         <text
           x="972"
@@ -27839,7 +27839,7 @@
     </g>
 
     <g>
-      <title>2026-07-24: 0 contributions</title>
+      <title>2026-07-31: 0 contributions</title>
       
         <text
           x="972"
@@ -27960,7 +27960,7 @@
     </g>
 
     <g>
-      <title>2026-07-25: 0 contributions</title>
+      <title>2026-08-01: 0 contributions</title>
       
         <text
           x="972"
@@ -28081,7 +28081,7 @@
     </g>
 
     <g>
-      <title>2026-07-26: 0 contributions</title>
+      <title>2026-08-02: 0 contributions</title>
       
         <text
           x="1000"
@@ -28202,7 +28202,7 @@
     </g>
 
     <g>
-      <title>2026-07-27: 0 contributions</title>
+      <title>2026-08-03: 0 contributions</title>
       
         <text
           x="1000"
@@ -28323,7 +28323,7 @@
     </g>
 
     <g>
-      <title>2026-07-28: 0 contributions</title>
+      <title>2026-08-04: 0 contributions</title>
       
         <text
           x="1000"
@@ -28444,7 +28444,7 @@
     </g>
 
     <g>
-      <title>2026-07-29: 0 contributions</title>
+      <title>2026-08-05: 0 contributions</title>
       
         <text
           x="1000"
@@ -28565,7 +28565,7 @@
     </g>
 
     <g>
-      <title>2026-07-30: 0 contributions</title>
+      <title>2026-08-06: 0 contributions</title>
       
         <text
           x="1000"
@@ -28686,7 +28686,7 @@
     </g>
 
     <g>
-      <title>2026-07-31: 0 contributions</title>
+      <title>2026-08-07: 0 contributions</title>
       
         <text
           x="1000"
@@ -28807,7 +28807,7 @@
     </g>
 
     <g>
-      <title>2026-08-01: 0 contributions</title>
+      <title>2026-08-08: 0 contributions</title>
       
         <text
           x="1000"
@@ -28928,7 +28928,7 @@
     </g>
 
     <g>
-      <title>2026-08-02: 0 contributions</title>
+      <title>2026-08-09: 0 contributions</title>
       
         <text
           x="1028"
@@ -29049,7 +29049,7 @@
     </g>
 
     <g>
-      <title>2026-08-03: 0 contributions</title>
+      <title>2026-08-10: 7 contributions</title>
       
         <text
           x="1028"
@@ -29154,9 +29154,9 @@
       x="1028"
       y="299"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -29170,7 +29170,7 @@
     </g>
 
     <g>
-      <title>2026-08-04: 0 contributions</title>
+      <title>2026-08-11: 2 contributions</title>
       
         <text
           x="1028"
@@ -29275,9 +29275,9 @@
       x="1028"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -29291,7 +29291,7 @@
     </g>
 
     <g>
-      <title>2026-08-05: 0 contributions</title>
+      <title>2026-08-12: 0 contributions</title>
       
         <text
           x="1028"
@@ -29412,7 +29412,7 @@
     </g>
 
     <g>
-      <title>2026-08-06: 0 contributions</title>
+      <title>2026-08-13: 4 contributions</title>
       
         <text
           x="1028"
@@ -29517,9 +29517,9 @@
       x="1028"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -29533,7 +29533,7 @@
     </g>
 
     <g>
-      <title>2026-08-07: 0 contributions</title>
+      <title>2026-08-14: 0 contributions</title>
       
         <text
           x="1028"
@@ -29654,7 +29654,7 @@
     </g>
 
     <g>
-      <title>2026-08-08: 0 contributions</title>
+      <title>2026-08-15: 0 contributions</title>
       
         <text
           x="1028"
@@ -29775,7 +29775,7 @@
     </g>
 
     <g>
-      <title>2026-08-09: 0 contributions</title>
+      <title>2026-08-16: 0 contributions</title>
       
         <text
           x="1056"
@@ -29896,7 +29896,7 @@
     </g>
 
     <g>
-      <title>2026-08-10: 7 contributions</title>
+      <title>2026-08-17: 0 contributions</title>
       
         <text
           x="1056"
@@ -30001,9 +30001,9 @@
       x="1056"
       y="299"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -30017,7 +30017,7 @@
     </g>
 
     <g>
-      <title>2026-08-11: 2 contributions</title>
+      <title>2026-08-18: 0 contributions</title>
       
         <text
           x="1056"
@@ -30122,9 +30122,9 @@
       x="1056"
       y="333"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -30138,7 +30138,7 @@
     </g>
 
     <g>
-      <title>2026-08-12: 0 contributions</title>
+      <title>2026-08-19: 0 contributions</title>
       
         <text
           x="1056"
@@ -30259,7 +30259,7 @@
     </g>
 
     <g>
-      <title>2026-08-13: 4 contributions</title>
+      <title>2026-08-20: 0 contributions</title>
       
         <text
           x="1056"
@@ -30364,9 +30364,9 @@
       x="1056"
       y="401"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -30380,7 +30380,7 @@
     </g>
 
     <g>
-      <title>2026-08-14: 0 contributions</title>
+      <title>2026-08-21: 0 contributions</title>
       
         <text
           x="1056"
@@ -30501,7 +30501,7 @@
     </g>
 
     <g>
-      <title>2026-08-15: 0 contributions</title>
+      <title>2026-08-22: 0 contributions</title>
       
         <text
           x="1056"
@@ -30622,7 +30622,7 @@
     </g>
 
     <g>
-      <title>2026-08-16: 0 contributions</title>
+      <title>2026-08-23: 0 contributions</title>
       
         <text
           x="1084"
@@ -30743,7 +30743,7 @@
     </g>
 
     <g>
-      <title>2026-08-17: 0 contributions</title>
+      <title>2026-08-24: 0 contributions</title>
       
         <text
           x="1084"
@@ -30864,7 +30864,7 @@
     </g>
 
     <g>
-      <title>2026-08-18: 0 contributions</title>
+      <title>2026-08-25: 0 contributions</title>
       
         <text
           x="1084"
@@ -30985,7 +30985,7 @@
     </g>
 
     <g>
-      <title>2026-08-19: 0 contributions</title>
+      <title>2026-08-26: 0 contributions</title>
       
         <text
           x="1084"
@@ -31106,7 +31106,7 @@
     </g>
 
     <g>
-      <title>2026-08-20: 0 contributions</title>
+      <title>2026-08-27: 0 contributions</title>
       
         <text
           x="1084"
@@ -31227,7 +31227,7 @@
     </g>
 
     <g>
-      <title>2026-08-21: 0 contributions</title>
+      <title>2026-08-28: 0 contributions</title>
       
         <text
           x="1084"
@@ -31348,7 +31348,7 @@
     </g>
 
     <g>
-      <title>2026-08-22: 0 contributions</title>
+      <title>2026-08-29: 0 contributions</title>
       
         <text
           x="1084"
@@ -31469,7 +31469,7 @@
     </g>
 
     <g>
-      <title>2026-08-23: 0 contributions</title>
+      <title>2026-08-30: 0 contributions</title>
       
         <text
           x="1112"
@@ -31590,7 +31590,7 @@
     </g>
 
     <g>
-      <title>2026-08-24: 0 contributions</title>
+      <title>2026-08-31: 0 contributions</title>
       
         <text
           x="1112"
@@ -31711,7 +31711,7 @@
     </g>
 
     <g>
-      <title>2026-08-25: 0 contributions</title>
+      <title>2026-09-01: 0 contributions</title>
       
         <text
           x="1112"
@@ -31832,7 +31832,7 @@
     </g>
 
     <g>
-      <title>2026-08-26: 0 contributions</title>
+      <title>2026-09-02: 0 contributions</title>
       
         <text
           x="1112"
@@ -31953,7 +31953,7 @@
     </g>
 
     <g>
-      <title>2026-08-27: 0 contributions</title>
+      <title>2026-09-03: 0 contributions</title>
       
         <text
           x="1112"
@@ -32074,7 +32074,7 @@
     </g>
 
     <g>
-      <title>2026-08-28: 0 contributions</title>
+      <title>2026-09-04: 0 contributions</title>
       
         <text
           x="1112"
@@ -32195,7 +32195,7 @@
     </g>
 
     <g>
-      <title>2026-08-29: 0 contributions</title>
+      <title>2026-09-05: 0 contributions</title>
       
         <text
           x="1112"
@@ -32316,7 +32316,7 @@
     </g>
 
     <g>
-      <title>2026-08-30: 0 contributions</title>
+      <title>2026-09-06: 0 contributions</title>
       
         <text
           x="1140"
@@ -32437,7 +32437,7 @@
     </g>
 
     <g>
-      <title>2026-08-31: 0 contributions</title>
+      <title>2026-09-07: 0 contributions</title>
       
         <text
           x="1140"
@@ -32558,7 +32558,7 @@
     </g>
 
     <g>
-      <title>2026-09-01: 0 contributions</title>
+      <title>2026-09-08: 0 contributions</title>
       
         <text
           x="1140"
@@ -32679,7 +32679,7 @@
     </g>
 
     <g>
-      <title>2026-09-02: 0 contributions</title>
+      <title>2026-09-09: 0 contributions</title>
       
         <text
           x="1140"
@@ -32800,7 +32800,7 @@
     </g>
 
     <g>
-      <title>2026-09-03: 0 contributions</title>
+      <title>2026-09-10: 0 contributions</title>
       
         <text
           x="1140"
@@ -32921,7 +32921,7 @@
     </g>
 
     <g>
-      <title>2026-09-04: 0 contributions</title>
+      <title>2026-09-11: 0 contributions</title>
       
         <text
           x="1140"
@@ -33042,7 +33042,7 @@
     </g>
 
     <g>
-      <title>2026-09-05: 0 contributions</title>
+      <title>2026-09-12: 0 contributions</title>
       
         <text
           x="1140"
@@ -33163,7 +33163,7 @@
     </g>
 
     <g>
-      <title>2026-09-06: 0 contributions</title>
+      <title>2026-09-13: 0 contributions</title>
       
         <text
           x="1168"
@@ -33284,7 +33284,7 @@
     </g>
 
     <g>
-      <title>2026-09-07: 0 contributions</title>
+      <title>2026-09-14: 0 contributions</title>
       
         <text
           x="1168"
@@ -33405,7 +33405,7 @@
     </g>
 
     <g>
-      <title>2026-09-08: 0 contributions</title>
+      <title>2026-09-15: 0 contributions</title>
       
         <text
           x="1168"
@@ -33526,7 +33526,7 @@
     </g>
 
     <g>
-      <title>2026-09-09: 0 contributions</title>
+      <title>2026-09-16: 0 contributions</title>
       
         <text
           x="1168"
@@ -33647,7 +33647,7 @@
     </g>
 
     <g>
-      <title>2026-09-10: 0 contributions</title>
+      <title>2026-09-17: 0 contributions</title>
       
         <text
           x="1168"
@@ -33768,7 +33768,7 @@
     </g>
 
     <g>
-      <title>2026-09-11: 0 contributions</title>
+      <title>2026-09-18: 0 contributions</title>
       
         <text
           x="1168"
@@ -33889,7 +33889,7 @@
     </g>
 
     <g>
-      <title>2026-09-12: 0 contributions</title>
+      <title>2026-09-19: 0 contributions</title>
       
         <text
           x="1168"
@@ -34010,7 +34010,7 @@
     </g>
 
     <g>
-      <title>2026-09-13: 0 contributions</title>
+      <title>2026-09-20: 0 contributions</title>
       
         <text
           x="1196"
@@ -34131,7 +34131,7 @@
     </g>
 
     <g>
-      <title>2026-09-14: 0 contributions</title>
+      <title>2026-09-21: 0 contributions</title>
       
         <text
           x="1196"
@@ -34252,7 +34252,7 @@
     </g>
 
     <g>
-      <title>2026-09-15: 0 contributions</title>
+      <title>2026-09-22: 0 contributions</title>
       
         <text
           x="1196"
@@ -34373,7 +34373,7 @@
     </g>
 
     <g>
-      <title>2026-09-16: 0 contributions</title>
+      <title>2026-09-23: 0 contributions</title>
       
         <text
           x="1196"
@@ -34494,7 +34494,7 @@
     </g>
 
     <g>
-      <title>2026-09-17: 0 contributions</title>
+      <title>2026-09-24: 0 contributions</title>
       
         <text
           x="1196"
@@ -34615,7 +34615,7 @@
     </g>
 
     <g>
-      <title>2026-09-18: 0 contributions</title>
+      <title>2026-09-25: 0 contributions</title>
       
         <text
           x="1196"
@@ -34736,7 +34736,7 @@
     </g>
 
     <g>
-      <title>2026-09-19: 0 contributions</title>
+      <title>2026-09-26: 0 contributions</title>
       
         <text
           x="1196"
@@ -34857,7 +34857,7 @@
     </g>
 
     <g>
-      <title>2026-09-20: 0 contributions</title>
+      <title>2026-09-27: 0 contributions</title>
       
         <text
           x="1224"
@@ -34978,7 +34978,7 @@
     </g>
 
     <g>
-      <title>2026-09-21: 0 contributions</title>
+      <title>2026-09-28: 0 contributions</title>
       
         <text
           x="1224"
@@ -35099,7 +35099,7 @@
     </g>
 
     <g>
-      <title>2026-09-22: 0 contributions</title>
+      <title>2026-09-29: 0 contributions</title>
       
         <text
           x="1224"
@@ -35220,7 +35220,7 @@
     </g>
 
     <g>
-      <title>2026-09-23: 0 contributions</title>
+      <title>2026-09-30: 0 contributions</title>
       
         <text
           x="1224"
@@ -35341,7 +35341,7 @@
     </g>
 
     <g>
-      <title>2026-09-24: 0 contributions</title>
+      <title>2026-10-01: 0 contributions</title>
       
         <text
           x="1224"
@@ -35462,7 +35462,7 @@
     </g>
 
     <g>
-      <title>2026-09-25: 0 contributions</title>
+      <title>2026-10-02: 0 contributions</title>
       
         <text
           x="1224"
@@ -35583,7 +35583,7 @@
     </g>
 
     <g>
-      <title>2026-09-26: 0 contributions</title>
+      <title>2026-10-03: 0 contributions</title>
       
         <text
           x="1224"
@@ -35704,7 +35704,7 @@
     </g>
 
     <g>
-      <title>2026-09-27: 0 contributions</title>
+      <title>2026-10-04: 0 contributions</title>
       
         <text
           x="1252"
@@ -35825,7 +35825,7 @@
     </g>
 
     <g>
-      <title>2026-09-28: 0 contributions</title>
+      <title>2026-10-05: 0 contributions</title>
       
         <text
           x="1252"
@@ -35946,7 +35946,7 @@
     </g>
 
     <g>
-      <title>2026-09-29: 0 contributions</title>
+      <title>2026-10-06: 0 contributions</title>
       
         <text
           x="1252"
@@ -36067,7 +36067,7 @@
     </g>
 
     <g>
-      <title>2026-09-30: 0 contributions</title>
+      <title>2026-10-07: 0 contributions</title>
       
         <text
           x="1252"
@@ -36188,7 +36188,7 @@
     </g>
 
     <g>
-      <title>2026-10-01: 0 contributions</title>
+      <title>2026-10-08: 0 contributions</title>
       
         <text
           x="1252"
@@ -36309,7 +36309,7 @@
     </g>
 
     <g>
-      <title>2026-10-02: 0 contributions</title>
+      <title>2026-10-09: 0 contributions</title>
       
         <text
           x="1252"
@@ -36430,7 +36430,7 @@
     </g>
 
     <g>
-      <title>2026-10-03: 0 contributions</title>
+      <title>2026-10-10: 0 contributions</title>
       
         <text
           x="1252"
@@ -36551,7 +36551,7 @@
     </g>
 
     <g>
-      <title>2026-10-04: 0 contributions</title>
+      <title>2026-10-11: 0 contributions</title>
       
         <text
           x="1280"
@@ -36672,7 +36672,7 @@
     </g>
 
     <g>
-      <title>2026-10-05: 0 contributions</title>
+      <title>2026-10-12: 0 contributions</title>
       
         <text
           x="1280"
@@ -36793,7 +36793,7 @@
     </g>
 
     <g>
-      <title>2026-10-06: 0 contributions</title>
+      <title>2026-10-13: 0 contributions</title>
       
         <text
           x="1280"
@@ -36914,7 +36914,7 @@
     </g>
 
     <g>
-      <title>2026-10-07: 0 contributions</title>
+      <title>2026-10-14: 0 contributions</title>
       
         <text
           x="1280"
@@ -37035,7 +37035,7 @@
     </g>
 
     <g>
-      <title>2026-10-08: 0 contributions</title>
+      <title>2026-10-15: 0 contributions</title>
       
         <text
           x="1280"
@@ -37156,7 +37156,7 @@
     </g>
 
     <g>
-      <title>2026-10-09: 0 contributions</title>
+      <title>2026-10-16: 0 contributions</title>
       
         <text
           x="1280"
@@ -37277,7 +37277,7 @@
     </g>
 
     <g>
-      <title>2026-10-10: 0 contributions</title>
+      <title>2026-10-17: 0 contributions</title>
       
         <text
           x="1280"
@@ -37398,7 +37398,7 @@
     </g>
 
     <g>
-      <title>2026-10-11: 0 contributions</title>
+      <title>2026-10-18: 0 contributions</title>
       
         <text
           x="1308"
@@ -37519,7 +37519,7 @@
     </g>
 
     <g>
-      <title>2026-10-12: 0 contributions</title>
+      <title>2026-10-19: 0 contributions</title>
       
         <text
           x="1308"
@@ -37640,7 +37640,7 @@
     </g>
 
     <g>
-      <title>2026-10-13: 0 contributions</title>
+      <title>2026-10-20: 0 contributions</title>
       
         <text
           x="1308"
@@ -37761,7 +37761,7 @@
     </g>
 
     <g>
-      <title>2026-10-14: 0 contributions</title>
+      <title>2026-10-21: 0 contributions</title>
       
         <text
           x="1308"
@@ -37882,7 +37882,7 @@
     </g>
 
     <g>
-      <title>2026-10-15: 0 contributions</title>
+      <title>2026-10-22: 0 contributions</title>
       
         <text
           x="1308"
@@ -38003,7 +38003,7 @@
     </g>
 
     <g>
-      <title>2026-10-16: 0 contributions</title>
+      <title>2026-10-23: 0 contributions</title>
       
         <text
           x="1308"
@@ -38124,7 +38124,7 @@
     </g>
 
     <g>
-      <title>2026-10-17: 0 contributions</title>
+      <title>2026-10-24: 0 contributions</title>
       
         <text
           x="1308"
@@ -38245,7 +38245,7 @@
     </g>
 
     <g>
-      <title>2026-10-18: 0 contributions</title>
+      <title>2026-10-25: 0 contributions</title>
       
         <text
           x="1336"
@@ -38366,7 +38366,7 @@
     </g>
 
     <g>
-      <title>2026-10-19: 0 contributions</title>
+      <title>2026-10-26: 0 contributions</title>
       
         <text
           x="1336"
@@ -38487,7 +38487,7 @@
     </g>
 
     <g>
-      <title>2026-10-20: 0 contributions</title>
+      <title>2026-10-27: 0 contributions</title>
       
         <text
           x="1336"
@@ -38608,7 +38608,7 @@
     </g>
 
     <g>
-      <title>2026-10-21: 0 contributions</title>
+      <title>2026-10-28: 0 contributions</title>
       
         <text
           x="1336"
@@ -38729,7 +38729,7 @@
     </g>
 
     <g>
-      <title>2026-10-22: 0 contributions</title>
+      <title>2026-10-29: 0 contributions</title>
       
         <text
           x="1336"
@@ -38850,7 +38850,7 @@
     </g>
 
     <g>
-      <title>2026-10-23: 0 contributions</title>
+      <title>2026-10-30: 0 contributions</title>
       
         <text
           x="1336"
@@ -38971,7 +38971,7 @@
     </g>
 
     <g>
-      <title>2026-10-24: 0 contributions</title>
+      <title>2026-10-31: 0 contributions</title>
       
         <text
           x="1336"
@@ -39092,7 +39092,7 @@
     </g>
 
     <g>
-      <title>2026-10-25: 0 contributions</title>
+      <title>2026-11-01: 0 contributions</title>
       
         <text
           x="1364"
@@ -39213,7 +39213,7 @@
     </g>
 
     <g>
-      <title>2026-10-26: 0 contributions</title>
+      <title>2026-11-02: 0 contributions</title>
       
         <text
           x="1364"
@@ -39334,7 +39334,7 @@
     </g>
 
     <g>
-      <title>2026-10-27: 0 contributions</title>
+      <title>2026-11-03: 0 contributions</title>
       
         <text
           x="1364"
@@ -39455,7 +39455,7 @@
     </g>
 
     <g>
-      <title>2026-10-28: 0 contributions</title>
+      <title>2026-11-04: 0 contributions</title>
       
         <text
           x="1364"
@@ -39576,7 +39576,7 @@
     </g>
 
     <g>
-      <title>2026-10-29: 0 contributions</title>
+      <title>2026-11-05: 0 contributions</title>
       
         <text
           x="1364"
@@ -39697,7 +39697,7 @@
     </g>
 
     <g>
-      <title>2026-10-30: 0 contributions</title>
+      <title>2026-11-06: 0 contributions</title>
       
         <text
           x="1364"
@@ -39818,7 +39818,7 @@
     </g>
 
     <g>
-      <title>2026-10-31: 0 contributions</title>
+      <title>2026-11-07: 0 contributions</title>
       
         <text
           x="1364"
@@ -39939,7 +39939,7 @@
     </g>
 
     <g>
-      <title>2026-11-01: 0 contributions</title>
+      <title>2026-11-08: 0 contributions</title>
       
         <text
           x="1392"
@@ -40060,7 +40060,7 @@
     </g>
 
     <g>
-      <title>2026-11-02: 0 contributions</title>
+      <title>2026-11-09: 0 contributions</title>
       
         <text
           x="1392"
@@ -40181,7 +40181,7 @@
     </g>
 
     <g>
-      <title>2026-11-03: 0 contributions</title>
+      <title>2026-11-10: 0 contributions</title>
       
         <text
           x="1392"
@@ -40302,7 +40302,7 @@
     </g>
 
     <g>
-      <title>2026-11-04: 0 contributions</title>
+      <title>2026-11-11: 0 contributions</title>
       
         <text
           x="1392"
@@ -40423,7 +40423,7 @@
     </g>
 
     <g>
-      <title>2026-11-05: 0 contributions</title>
+      <title>2026-11-12: 0 contributions</title>
       
         <text
           x="1392"
@@ -40544,7 +40544,7 @@
     </g>
 
     <g>
-      <title>2026-11-06: 0 contributions</title>
+      <title>2026-11-13: 0 contributions</title>
       
         <text
           x="1392"
@@ -40665,7 +40665,7 @@
     </g>
 
     <g>
-      <title>2026-11-07: 0 contributions</title>
+      <title>2026-11-14: 0 contributions</title>
       
         <text
           x="1392"
@@ -40786,7 +40786,7 @@
     </g>
 
     <g>
-      <title>2026-11-08: 0 contributions</title>
+      <title>2026-11-15: 0 contributions</title>
       
         <text
           x="1420"
@@ -40907,7 +40907,7 @@
     </g>
 
     <g>
-      <title>2026-11-09: 0 contributions</title>
+      <title>2026-11-16: 0 contributions</title>
       
         <text
           x="1420"
@@ -41028,7 +41028,7 @@
     </g>
 
     <g>
-      <title>2026-11-10: 0 contributions</title>
+      <title>2026-11-17: 0 contributions</title>
       
         <text
           x="1420"
@@ -41149,7 +41149,7 @@
     </g>
 
     <g>
-      <title>2026-11-11: 0 contributions</title>
+      <title>2026-11-18: 0 contributions</title>
       
         <text
           x="1420"
@@ -41270,7 +41270,7 @@
     </g>
 
     <g>
-      <title>2026-11-12: 0 contributions</title>
+      <title>2026-11-19: 0 contributions</title>
       
         <text
           x="1420"
@@ -41391,7 +41391,7 @@
     </g>
 
     <g>
-      <title>2026-11-13: 0 contributions</title>
+      <title>2026-11-20: 0 contributions</title>
       
         <text
           x="1420"
@@ -41512,7 +41512,7 @@
     </g>
 
     <g>
-      <title>2026-11-14: 0 contributions</title>
+      <title>2026-11-21: 0 contributions</title>
       
         <text
           x="1420"
@@ -41633,7 +41633,7 @@
     </g>
 
     <g>
-      <title>2026-11-15: 0 contributions</title>
+      <title>2026-11-22: 9 contributions</title>
       
         <text
           x="1448"
@@ -41738,9 +41738,9 @@
       x="1448"
       y="265"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -41754,7 +41754,7 @@
     </g>
 
     <g>
-      <title>2026-11-16: 0 contributions</title>
+      <title>2026-11-23: 0 contributions</title>
       
         <text
           x="1448"
@@ -41875,7 +41875,7 @@
     </g>
 
     <g>
-      <title>2026-11-17: 0 contributions</title>
+      <title>2026-11-24: 0 contributions</title>
       
         <text
           x="1448"
@@ -41996,7 +41996,7 @@
     </g>
 
     <g>
-      <title>2026-11-18: 0 contributions</title>
+      <title>2026-11-25: 0 contributions</title>
       
         <text
           x="1448"
@@ -42117,7 +42117,7 @@
     </g>
 
     <g>
-      <title>2026-11-19: 0 contributions</title>
+      <title>2026-11-26: 0 contributions</title>
       
         <text
           x="1448"
@@ -42238,7 +42238,7 @@
     </g>
 
     <g>
-      <title>2026-11-20: 0 contributions</title>
+      <title>2026-11-27: 0 contributions</title>
       
         <text
           x="1448"
@@ -42359,7 +42359,7 @@
     </g>
 
     <g>
-      <title>2026-11-21: 0 contributions</title>
+      <title>2026-11-28: 0 contributions</title>
       
         <text
           x="1448"
@@ -42480,7 +42480,7 @@
     </g>
 
     <g>
-      <title>2026-11-22: 9 contributions</title>
+      <title>2026-11-29: 0 contributions</title>
       
         <text
           x="1476"
@@ -42585,9 +42585,9 @@
       x="1476"
       y="265"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -42601,7 +42601,7 @@
     </g>
 
     <g>
-      <title>2026-11-23: 0 contributions</title>
+      <title>2026-11-30: 0 contributions</title>
       
         <text
           x="1476"
@@ -42722,7 +42722,7 @@
     </g>
 
     <g>
-      <title>2026-11-24: 0 contributions</title>
+      <title>2026-12-01: 3 contributions</title>
       
         <text
           x="1476"
@@ -42827,9 +42827,9 @@
       x="1476"
       y="333"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -42843,7 +42843,7 @@
     </g>
 
     <g>
-      <title>2026-11-25: 0 contributions</title>
+      <title>2026-12-02: 19 contributions</title>
       
         <text
           x="1476"
@@ -42948,9 +42948,9 @@
       x="1476"
       y="367"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -42964,7 +42964,7 @@
     </g>
 
     <g>
-      <title>2026-11-26: 0 contributions</title>
+      <title>2026-12-03: 19 contributions</title>
       
         <text
           x="1476"
@@ -43069,9 +43069,9 @@
       x="1476"
       y="401"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -43085,7 +43085,7 @@
     </g>
 
     <g>
-      <title>2026-11-27: 0 contributions</title>
+      <title>2026-12-04: 6 contributions</title>
       
         <text
           x="1476"
@@ -43190,9 +43190,9 @@
       x="1476"
       y="435"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -43206,7 +43206,7 @@
     </g>
 
     <g>
-      <title>2026-11-28: 0 contributions</title>
+      <title>2026-12-05: 4 contributions</title>
       
         <text
           x="1476"
@@ -43311,9 +43311,9 @@
       x="1476"
       y="469"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -43327,7 +43327,7 @@
     </g>
 
     <g>
-      <title>2026-11-29: 0 contributions</title>
+      <title>2026-12-06: 9 contributions</title>
       
         <text
           x="1504"
@@ -43432,9 +43432,9 @@
       x="1504"
       y="265"
       class="glyph"
-      fill="#d1d5db"
+      fill="#bbf7d0"
       opacity="0">
-      .
+      :
       <set
         attributeName="opacity"
         to="1"
@@ -43448,7 +43448,7 @@
     </g>
 
     <g>
-      <title>2026-11-30: 0 contributions</title>
+      <title>2026-12-07: 14 contributions</title>
       
         <text
           x="1504"
@@ -43553,9 +43553,9 @@
       x="1504"
       y="299"
       class="glyph"
-      fill="#d1d5db"
+      fill="#4ade80"
       opacity="0">
-      .
+      +
       <set
         attributeName="opacity"
         to="1"
@@ -43569,7 +43569,7 @@
     </g>
 
     <g>
-      <title>2026-12-01: 3 contributions</title>
+      <title>2026-12-08: 9 contributions</title>
       
         <text
           x="1504"
@@ -43690,7 +43690,7 @@
     </g>
 
     <g>
-      <title>2026-12-02: 19 contributions</title>
+      <title>2026-12-09: 0 contributions</title>
       
         <text
           x="1504"
@@ -43795,9 +43795,9 @@
       x="1504"
       y="367"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -43811,7 +43811,7 @@
     </g>
 
     <g>
-      <title>2026-12-03: 19 contributions</title>
+      <title>2026-12-10: 0 contributions</title>
       
         <text
           x="1504"
@@ -43916,9 +43916,9 @@
       x="1504"
       y="401"
       class="glyph"
-      fill="#4ade80"
+      fill="#d1d5db"
       opacity="0">
-      +
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -43932,7 +43932,7 @@
     </g>
 
     <g>
-      <title>2026-12-04: 6 contributions</title>
+      <title>2026-12-11: 0 contributions</title>
       
         <text
           x="1504"
@@ -44037,9 +44037,9 @@
       x="1504"
       y="435"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -44053,7 +44053,7 @@
     </g>
 
     <g>
-      <title>2026-12-05: 4 contributions</title>
+      <title>2026-12-12: 0 contributions</title>
       
         <text
           x="1504"
@@ -44158,9 +44158,9 @@
       x="1504"
       y="469"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -44174,7 +44174,7 @@
     </g>
 
     <g>
-      <title>2026-12-06: 9 contributions</title>
+      <title>2026-12-13: 0 contributions</title>
       
         <text
           x="1532"
@@ -44279,9 +44279,9 @@
       x="1532"
       y="265"
       class="glyph"
-      fill="#bbf7d0"
+      fill="#d1d5db"
       opacity="0">
-      :
+      .
       <set
         attributeName="opacity"
         to="1"
@@ -44294,735 +44294,9 @@
     </text>
     </g>
 
-    <g>
-      <title>2026-12-07: 14 contributions</title>
-      
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.730s; replay.click+2.730s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.785s; replay.click+2.785s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.840s; replay.click+2.840s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.895s; replay.click+2.895s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.950s; replay.click+2.950s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.005s; replay.click+3.005s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="299"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.060s; replay.click+3.060s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="299"
-      class="glyph"
-      fill="#4ade80"
-      opacity="0">
-      +
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.155s; replay.click+3.155s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
-    <g>
-      <title>2026-12-08: 9 contributions</title>
-      
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.732s; replay.click+2.732s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.787s; replay.click+2.787s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          #
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.842s; replay.click+2.842s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.897s; replay.click+2.897s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.952s; replay.click+2.952s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.007s; replay.click+3.007s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="333"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.062s; replay.click+3.062s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="333"
-      class="glyph"
-      fill="#bbf7d0"
-      opacity="0">
-      :
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.157s; replay.click+3.157s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
-    <g>
-      <title>2026-12-09: 0 contributions</title>
-      
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.734s; replay.click+2.734s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.789s; replay.click+2.789s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.844s; replay.click+2.844s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          #
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.899s; replay.click+2.899s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.954s; replay.click+2.954s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.009s; replay.click+3.009s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="367"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.064s; replay.click+3.064s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="367"
-      class="glyph"
-      fill="#d1d5db"
-      opacity="0">
-      .
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.159s; replay.click+3.159s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
-    <g>
-      <title>2026-12-10: 0 contributions</title>
-      
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.736s; replay.click+2.736s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.791s; replay.click+2.791s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.846s; replay.click+2.846s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.901s; replay.click+2.901s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.956s; replay.click+2.956s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.011s; replay.click+3.011s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="401"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.066s; replay.click+3.066s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="401"
-      class="glyph"
-      fill="#d1d5db"
-      opacity="0">
-      .
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.161s; replay.click+3.161s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
-    <g>
-      <title>2026-12-11: 0 contributions</title>
-      
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.738s; replay.click+2.738s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#4ade80"
-          opacity="0">
-          #
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.793s; replay.click+2.793s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.848s; replay.click+2.848s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          .
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.903s; replay.click+2.903s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.958s; replay.click+2.958s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.013s; replay.click+3.013s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="435"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.068s; replay.click+3.068s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="435"
-      class="glyph"
-      fill="#d1d5db"
-      opacity="0">
-      .
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.163s; replay.click+3.163s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
-    <g>
-      <title>2026-12-12: 0 contributions</title>
-      
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.740s; replay.click+2.740s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.795s; replay.click+2.795s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.850s; replay.click+2.850s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#d1d5db"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.905s; replay.click+2.905s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#16a34a"
-          opacity="0">
-          :
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="2.960s; replay.click+2.960s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#bbf7d0"
-          opacity="0">
-          +
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.015s; replay.click+3.015s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-        <text
-          x="1532"
-          y="469"
-          class="glyph"
-          fill="#14532d"
-          opacity="0">
-          @
-          <set
-            attributeName="opacity"
-            to="1"
-            begin="3.070s; replay.click+3.070s"
-            dur="0.075s"
-            fill="remove"/>
-        </text>
-      
-    <text
-      x="1532"
-      y="469"
-      class="glyph"
-      fill="#d1d5db"
-      opacity="0">
-      .
-      <set
-        attributeName="opacity"
-        to="1"
-        begin="3.165s; replay.click+3.165s"
-        fill="freeze"/>
-      <set
-        attributeName="opacity"
-        to="0"
-        begin="replay.click"/>
-    </text>
-    </g>
-
   <!-- Typed summary -->
   <text x="76" y="565" class="summary">
-    <tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.415s; replay.click+3.415s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.450s; replay.click+3.450s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">8<set attributeName="opacity" to="1" begin="3.485s; replay.click+3.485s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.520s; replay.click+3.520s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">c<set attributeName="opacity" to="1" begin="3.555s; replay.click+3.555s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.590s; replay.click+3.590s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.625s; replay.click+3.625s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.660s; replay.click+3.660s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="3.695s; replay.click+3.695s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.730s; replay.click+3.730s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="3.765s; replay.click+3.765s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">u<set attributeName="opacity" to="1" begin="3.800s; replay.click+3.800s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.835s; replay.click+3.835s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.870s; replay.click+3.870s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.905s; replay.click+3.905s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.940s; replay.click+3.940s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="3.975s; replay.click+3.975s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.010s; replay.click+4.010s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.045s; replay.click+4.045s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.080s; replay.click+4.080s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.115s; replay.click+4.115s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.150s; replay.click+4.150s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.185s; replay.click+4.185s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.220s; replay.click+4.220s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="4.255s; replay.click+4.255s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.290s; replay.click+4.290s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="4.325s; replay.click+4.325s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.360s; replay.click+4.360s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="4.395s; replay.click+4.395s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.430s; replay.click+4.430s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.465s; replay.click+4.465s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="4.500s; replay.click+4.500s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="4.535s; replay.click+4.535s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.570s; replay.click+4.570s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.605s; replay.click+4.605s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">k<set attributeName="opacity" to="1" begin="4.640s; replay.click+4.640s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.675s; replay.click+4.675s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.710s; replay.click+4.710s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.745s; replay.click+4.745s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.780s; replay.click+4.780s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.815s; replay.click+4.815s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.850s; replay.click+4.850s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.885s; replay.click+4.885s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="4.920s; replay.click+4.920s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.955s; replay.click+4.955s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.990s; replay.click+4.990s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="5.025s; replay.click+5.025s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.060s; replay.click+5.060s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="5.095s; replay.click+5.095s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="5.130s; replay.click+5.130s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="5.165s; replay.click+5.165s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.200s; replay.click+5.200s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">6<set attributeName="opacity" to="1" begin="5.235s; replay.click+5.235s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="5.270s; replay.click+5.270s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan>
+    <tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.403s; replay.click+3.403s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">4<set attributeName="opacity" to="1" begin="3.438s; replay.click+3.438s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">8<set attributeName="opacity" to="1" begin="3.473s; replay.click+3.473s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.508s; replay.click+3.508s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">c<set attributeName="opacity" to="1" begin="3.543s; replay.click+3.543s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.578s; replay.click+3.578s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.613s; replay.click+3.613s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.648s; replay.click+3.648s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="3.683s; replay.click+3.683s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.718s; replay.click+3.718s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="3.753s; replay.click+3.753s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">u<set attributeName="opacity" to="1" begin="3.788s; replay.click+3.788s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="3.823s; replay.click+3.823s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">i<set attributeName="opacity" to="1" begin="3.858s; replay.click+3.858s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">o<set attributeName="opacity" to="1" begin="3.893s; replay.click+3.893s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">n<set attributeName="opacity" to="1" begin="3.928s; replay.click+3.928s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="3.963s; replay.click+3.963s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="3.998s; replay.click+3.998s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.033s; replay.click+4.033s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.068s; replay.click+4.068s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.103s; replay.click+4.103s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.138s; replay.click+4.138s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.173s; replay.click+4.173s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.208s; replay.click+4.208s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="4.243s; replay.click+4.243s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.278s; replay.click+4.278s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="4.313s; replay.click+4.313s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.348s; replay.click+4.348s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="4.383s; replay.click+4.383s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.418s; replay.click+4.418s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.453s; replay.click+4.453s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="4.488s; replay.click+4.488s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">r<set attributeName="opacity" to="1" begin="4.523s; replay.click+4.523s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.558s; replay.click+4.558s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="4.593s; replay.click+4.593s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">k<set attributeName="opacity" to="1" begin="4.628s; replay.click+4.628s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.663s; replay.click+4.663s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.698s; replay.click+4.698s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.733s; replay.click+4.733s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">·<set attributeName="opacity" to="1" begin="4.768s; replay.click+4.768s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.803s; replay.click+4.803s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.838s; replay.click+4.838s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="4.873s; replay.click+4.873s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">b<set attributeName="opacity" to="1" begin="4.908s; replay.click+4.908s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">e<set attributeName="opacity" to="1" begin="4.943s; replay.click+4.943s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">s<set attributeName="opacity" to="1" begin="4.978s; replay.click+4.978s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">t<set attributeName="opacity" to="1" begin="5.013s; replay.click+5.013s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.048s; replay.click+5.048s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">d<set attributeName="opacity" to="1" begin="5.083s; replay.click+5.083s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">a<set attributeName="opacity" to="1" begin="5.118s; replay.click+5.118s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">y<set attributeName="opacity" to="1" begin="5.153s; replay.click+5.153s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0"> <set attributeName="opacity" to="1" begin="5.188s; replay.click+5.188s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">6<set attributeName="opacity" to="1" begin="5.223s; replay.click+5.223s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan><tspan opacity="0">0<set attributeName="opacity" to="1" begin="5.258s; replay.click+5.258s" fill="freeze"/><set attributeName="opacity" to="0" begin="replay.click"/></tspan>
   </text>
 
   <!-- Contribution glyph legend -->
